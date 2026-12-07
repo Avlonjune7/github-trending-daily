@@ -1,0 +1,225 @@
+{
+  "id": "daily-2026-12-07",
+  "period": "daily",
+  "date": "2026-12-07",
+  "collectedAt": "2026-12-07T10:06:21+08:00",
+  "title": "GitHub 热榜日报 · 官方前十",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "note": "北京时间 2026-12-07 10:06 读取 GitHub 官方 Trending 日榜，页面显示 12 个条目，仅收录原始顺序前 10 名；stars 为页面当时显示的 stars today，并非北京时间自然日结算。跨日期重复上榜正常保留。未取得符合本期日期与数值约束的同期历史快照，省略 metrics，增长率保持缺失，不以当前总 Star 估算。分类均复用历史名称。项目介绍依据官方 README；首次收录的 Basalt 与 icm-architect、重新上榜的 OpenWorker 与 Chrome DevTools、README 更新的 oMLX 与 Unsloth 已核验；未逐项安装实测。",
+  "projects": [
+    {
+      "title": "Strata 本地 AI 运行工具",
+      "category": "AI 与智能体",
+      "features": "在桌面或终端运行本地模型，并向编码工具提供兼容 API。",
+      "overview": "Strata 是本地模型运行工具，提供桌面聊天应用和终端入口。用户可下载适合自己硬件的模型，在本机运行聊天、编码和图像相关任务；它通过兼容 OpenAI 与 Anthropic 的接口连接 Codex、Claude Code 等工具。",
+      "deployment": "可从官方 Release 下载 Windows、Linux 或 macOS 安装包，启动后选择模型；终端用户可按官方指南安装并运行 strata launch。连接编码工具时参考 strata connect 的设置说明。",
+      "reason": "适合希望在自有电脑上使用模型并接入编码工具的用户，例如把本地推理服务连接到现有 CLI 工作流。",
+      "caution": "模型包大小和运行速度取决于内存、显卡及量化版本；项目列出的硬件支持有平台和实验性差异，下载前应按官方硬件指南选择合适模型。",
+      "repo": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "rank": 1,
+      "stars": 1170,
+      "language": "C++",
+      "contentSources": [
+        {
+          "url": "https://github.com/Niko1221/Strata/blob/main/README.md",
+          "sha": "c4b8cf77b7048c6613fa819a83ba19b9ec749d90"
+        }
+      ],
+      "contentCheckedAt": "2026-12-06T10:05:34+08:00"
+    },
+    {
+      "title": "Bitcoin Core 节点软件",
+      "category": "金融工具",
+      "features": "运行比特币全节点，下载并验证区块与交易，可选钱包和图形界面。",
+      "overview": "Bitcoin Core 连接比特币点对点网络，下载并完整验证区块及交易。项目同时包含可选的钱包和图形界面，是运行和开发比特币节点软件的主要代码库；仓库的 master 分支用于集成与开发。",
+      "deployment": "普通用户可从 Bitcoin Core 官方下载页面获取可直接使用的稳定二进制版本；开发者可参考仓库 doc 目录按平台编译源码。钱包和图形界面属于可选构建组件。",
+      "reason": "适合需要自行验证链上数据、运行全节点或研究比特币协议的用户与开发者，例如在本机独立校验收到的交易。",
+      "caution": "仓库 master 分支虽持续构建测试，但官方不保证完全稳定；实际使用宜选择正式发布版本。节点需下载和验证链上数据，涉及磁盘、网络与运行维护成本。",
+      "repo": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "rank": 2,
+      "stars": 276,
+      "language": "C++",
+      "contentSources": [
+        {
+          "url": "https://github.com/bitcoin/bitcoin/blob/master/README.md",
+          "sha": "cfabb7f6723b0fb1cc30db62c776875b868f42a1"
+        }
+      ],
+      "contentCheckedAt": "2026-12-05T09:58:15+08:00"
+    },
+    {
+      "title": "OpenWorker 本地智能体桌面应用",
+      "category": "AI 与智能体",
+      "features": "在本机运行可审批的智能体任务，并提供构建智能体应用的 SDK。",
+      "overview": "OpenWorker 提供桌面应用和 Harness SDK。桌面端可用云端或本地模型处理研究、写作、代码审查及跨工具任务，并记录工具操作与审批；SDK 则提供智能体循环、工具调用、流式输出和持久会话能力，供开发者构建自己的应用。",
+      "deployment": "桌面版可按 README 下载 macOS 或 Windows 安装包，添加模型密钥或连接 Ollama 后选择工作文件夹开始任务。开发者可另装 TypeScript SDK，或按文档从源码运行。",
+      "reason": "适合想在本机处理文档、代码和连接工具的个人或团队，例如让智能体整理会议笔记并在写入前审核操作；SDK 适合自建智能体应用。",
+      "caution": "桌面版仍处于公开测试阶段；Windows 安装包尚未代码签名，可能触发 SmartScreen。模型服务与连接器的访问范围、审批和沙箱设置需自行核对。",
+      "repo": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "rank": 3,
+      "stars": 427,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/andrewyng/openworker/blob/main/README.md",
+          "sha": "281c73dcc5156c7925334ec7d8635d6132e5ea9e"
+        }
+      ],
+      "contentCheckedAt": "2026-12-05T09:58:15+08:00",
+      "isNew": true
+    },
+    {
+      "title": "oMLX Mac 本地模型服务",
+      "category": "AI 与智能体",
+      "features": "在 Apple Silicon Mac 上运行本地模型，提供连续批处理和分层 KV 缓存。",
+      "overview": "oMLX 是面向 Apple Silicon 的本地模型推理服务，提供菜单栏应用、管理界面和 OpenAI 兼容 API。它可同时服务多个模型请求，通过连续批处理及内存与 SSD 两级 KV 缓存复用上下文，并支持文本、视觉、嵌入和重排序模型。",
+      "deployment": "需 macOS 15 以上和 Apple Silicon；可下载官方 DMG，按欢迎页设置模型目录并启动服务，也可通过 Homebrew 或源码安装。已有 OpenAI 兼容客户端可连接本地 API。",
+      "reason": "适合希望在 Mac 上为编码智能体或本地应用提供模型服务的开发者，例如让多个客户端复用同一模型服务器与缓存。",
+      "caution": "模型速度和内存占用取决于硬件及模型；部分模型家族需要原生 Metal 内核，否则会回退到较慢路径。多 Mac 推理仍属实验能力，部署前核对兼容性。",
+      "repo": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "rank": 4,
+      "stars": 306,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/jundot/omlx/blob/main/README.md",
+          "sha": "0566c216f21f8bc71111b669c0c0607e98ccffc5"
+        }
+      ],
+      "contentCheckedAt": "2026-12-07T10:07:23+08:00"
+    },
+    {
+      "title": "Basalt Blackwell 本地推理引擎",
+      "category": "AI 与智能体",
+      "features": "在 NVIDIA Blackwell 设备上运行指定大模型，提供 OpenAI 与 Anthropic 兼容服务。",
+      "overview": "Basalt 是面向 NVIDIA Blackwell 的本地大模型推理引擎，可将混合专家模型中放不进显存的部分放在系统内存，并可使用多张 GPU。项目提供 Web 界面与兼容 OpenAI、Anthropic 的服务端，支持其文档列出的模型和打包格式。",
+      "deployment": "需要受支持的 Blackwell GPU、CUDA 13 及相应系统环境。可下载官方 Release，或按 README 从源码构建，取得项目兼容的模型包后配置服务并启动。",
+      "reason": "适合已有 Blackwell 工作站或 DGX Spark、希望在本机向应用提供模型 API 的开发者，例如为编码工具部署兼容模型服务。",
+      "caution": "硬件范围较窄，预编译 Linux 包还要求较新的 glibc 和 C++ 运行库；Ubuntu 22.04 等环境须考虑源码构建或容器。模型包、系统内存与多卡配置需按文档核对。",
+      "repo": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "rank": 5,
+      "stars": 304,
+      "language": "C++",
+      "contentSources": [
+        {
+          "url": "https://github.com/jesdga95/basalt/blob/main/README.md",
+          "sha": "3ad2108251fb3b00db906333b9f8a276f96440ae"
+        }
+      ],
+      "contentCheckedAt": "2026-12-07T10:07:23+08:00",
+      "isNew": true
+    },
+    {
+      "title": "Infisical 密钥与安全基础设施",
+      "category": "安全与隐私",
+      "features": "集中管理应用密钥、证书和特权访问，并提供泄露扫描与同步。",
+      "overview": "Infisical 是面向团队的开源安全基础设施平台。它将应用密钥和环境配置集中管理，支持版本记录、轮换和同步；平台还覆盖密钥泄露扫描、证书生命周期、加密密钥管理及特权访问，供开发与运维流程按权限接入。",
+      "deployment": "可注册托管服务，或按官方自托管指南部署；本地试用需 Git 与 Docker，复制示例环境文件后用 Compose 启动。仅做泄露扫描时可单独使用 CLI。",
+      "reason": "适合需要在多个环境统一管理机密配置的团队，例如将应用密钥同步到部署平台并追踪轮换；证书与特权访问能力可按需求选用。",
+      "caution": "仓库的 ee 目录包含需许可证的企业功能，不能把所有能力视为免费版可用；自托管须维护服务和密钥保护。安全漏洞应按官方私密披露渠道报告。",
+      "repo": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "rank": 6,
+      "stars": 702,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/Infisical/infisical/blob/main/README.md",
+          "sha": "a35a3d0ab31ae75a85e75e19e8c5e941c196212e"
+        }
+      ],
+      "contentCheckedAt": "2026-12-05T09:58:15+08:00"
+    },
+    {
+      "title": "Chrome DevTools 智能体调试接口",
+      "category": "开发工具",
+      "features": "让编码智能体经 MCP 或 CLI 操作 Chrome，并查看调试与性能信息。",
+      "overview": "Chrome DevTools for agents 将 Chrome 调试能力提供给编码智能体，可通过 MCP 服务或 CLI 操作浏览器。它结合 DevTools 性能追踪、网络和控制台检查、截图，以及 Puppeteer 页面自动化，帮助智能体复现问题并分析页面表现。",
+      "deployment": "需要 Node.js LTS、npm 和受支持的 Chrome。可按 README 把 npx 启动命令加入 MCP 客户端；也能全局安装包后用 CLI 操作，或按宿主安装附带技能。",
+      "reason": "适合前端开发者让智能体检查网络请求、控制台错误和页面性能，例如录制性能追踪后定位加载瓶颈。",
+      "caution": "MCP 客户端可读取并修改所连接浏览器的数据，应避免暴露敏感会话。官方只保证 Chrome 和 Chrome for Testing；使用统计默认开启，可按文档关闭。",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "rank": 7,
+      "stars": 405,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md",
+          "sha": "9f9a0ad37bb7b454e2ae14c0f253dfd8e66ce6d2"
+        }
+      ],
+      "contentCheckedAt": "2026-12-05T09:58:15+08:00",
+      "isNew": true
+    },
+    {
+      "title": "ICM Architect 智能体工作区技能",
+      "category": "开发工具",
+      "features": "用目录、编号步骤与 Markdown 状态文件搭建可理解的智能体工作区。",
+      "overview": "icm-architect 是遵循 Agent Skills 格式的工作区设计技能，可从流程描述搭建 ICM 目录结构，或审查并迁移现有文件夹。它用编号目录表达顺序、层级限定上下文、普通 Markdown 记录状态，并通过每步检查和无记忆走查验证结构。",
+      "deployment": "将 icm-architect 文件夹放入所用智能体的技能目录，按 README 的宿主路径安装，然后让智能体设计或重组工作区。可选 Python 标准库脚本用于检查链接、生成索引等。",
+      "reason": "适合希望用可读文件组织研究、文档或多阶段工作流的个人与团队，例如把现有资料整理成可逐步执行和检查的目录。",
+      "caution": "这是一套文件组织方法，不保证目录化后任务质量自动提升；重组现有仓库涉及迁移与链接调整，README 规定先给出迁移图供审批，再逐项验证。",
+      "repo": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "rank": 8,
+      "stars": 2723,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/RinDig/icm-architect/blob/main/README.md",
+          "sha": "4363d15909d7bfb8769f596f96621808fb176021"
+        }
+      ],
+      "contentCheckedAt": "2026-12-07T10:07:23+08:00",
+      "isNew": true
+    },
+    {
+      "title": "Unsloth 模型运行与训练平台",
+      "category": "AI 与智能体",
+      "features": "提供桌面应用、Web 界面和代码库，用于本地模型运行、微调与导出。",
+      "overview": "Unsloth 提供桌面应用、Studio Web 界面及代码版 Core，覆盖本地语言模型和多模态模型的运行、训练、微调与导出。项目还提供模型服务 API，以及连接编码智能体与本地模型的入口，面向不同硬件和工作方式。",
+      "deployment": "可从官方 Release 下载 Windows、macOS 或 Linux 桌面版；也可按文档选择 Docker、Studio 或代码版。安装后选择兼容模型与设备，按界面或指南开始推理、微调。",
+      "reason": "适合希望在个人工作站训练或运行开源模型的开发者，例如用现有数据微调模型后导出并接入应用或编码智能体。",
+      "caution": "具体模型、训练方式和后端对设备与显存要求不同；README 的速度及显存节省数字是项目宣称的结果，不代表所有硬件和任务都能复现，需核对对应指南。",
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "rank": 9,
+      "stars": 476,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/unslothai/unsloth/blob/main/README.md",
+          "sha": "ffb9422243de08864bb853bce0d9d28726334031"
+        }
+      ],
+      "contentCheckedAt": "2026-12-07T10:07:23+08:00"
+    },
+    {
+      "title": "OpenUI 生成式界面框架",
+      "category": "前端与设计",
+      "features": "让模型输出结构化界面，并在 React、Vue 等前端中流式渲染。",
+      "overview": "OpenUI 围绕适合流式输出的 OpenUI Lang 构建生成式界面框架。开发者定义允许使用的组件库，框架据此生成模型提示，再把模型输出逐步解析为可交互界面；核心层与前端框架解耦，提供 React、Vue、Svelte、Angular 运行时。",
+      "deployment": "可用官方 CLI 创建带流式渲染的示例应用，再定义组件库并接入模型输出。已有项目可按前端框架选择相应运行时；React 另有预制聊天界面和组件库。",
+      "reason": "适合在聊天助手或业务应用中让模型按受控组件生成图表、表单等界面的前端团队，例如把回答逐步渲染成可操作页面。",
+      "caution": "模型只能可靠生成已定义并接入的组件；不同框架提供的预制 UI 能力不完全一致。README 的 Token 节省数字是项目基准结果，不应推断所有应用都能达到。",
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "rank": 10,
+      "stars": 1056,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/thesysdev/openui/blob/main/README.md",
+          "sha": "b609e3c75939ae9308206a6b7eff59c573165cf7"
+        }
+      ],
+      "contentCheckedAt": "2026-12-05T09:58:15+08:00"
+    }
+  ]
+}
