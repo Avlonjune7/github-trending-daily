@@ -1,0 +1,223 @@
+{
+  "id": "daily-2026-12-08",
+  "period": "daily",
+  "date": "2026-12-08",
+  "collectedAt": "2026-12-08T10:01:10+08:00",
+  "title": "GitHub 热榜日报 · 官方前十",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "note": "北京时间 2026-12-08 10:01 读取 GitHub 官方 Trending 日榜，页面显示 16 个条目，仅收录原始顺序前 10 名；stars 为页面当时显示的 stars today，并非北京时间自然日结算。跨日期重复上榜正常保留。未取得符合本期日期与数值约束的同期历史快照，省略 metrics，增长率保持缺失，不以当前总 Star 估算。远程工作资料清单无法归入既有用途类，新增可复用的「职业与工作」分类。项目介绍依据官方 README；首次收录的 Magnitude 与 Awesome Remote Job、README 更新的 OpenUI、Basalt 与 Unsloth 已核验；未逐项安装实测。",
+  "projects": [
+    {
+      "title": "ICM Architect 智能体工作区技能",
+      "category": "开发工具",
+      "features": "用目录、编号步骤与 Markdown 状态文件搭建可理解的智能体工作区。",
+      "overview": "icm-architect 是遵循 Agent Skills 格式的工作区设计技能，可从流程描述搭建 ICM 目录结构，或审查并迁移现有文件夹。它用编号目录表达顺序、层级限定上下文、普通 Markdown 记录状态，并通过每步检查和无记忆走查验证结构。",
+      "deployment": "将 icm-architect 文件夹放入所用智能体的技能目录，按 README 的宿主路径安装，然后让智能体设计或重组工作区。可选 Python 标准库脚本用于检查链接、生成索引等。",
+      "reason": "适合希望用可读文件组织研究、文档或多阶段工作流的个人与团队，例如把现有资料整理成可逐步执行和检查的目录。",
+      "caution": "这是一套文件组织方法，不保证目录化后任务质量自动提升；重组现有仓库涉及迁移与链接调整，README 规定先给出迁移图供审批，再逐项验证。",
+      "repo": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "rank": 1,
+      "stars": 1293,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/RinDig/icm-architect/blob/main/README.md",
+          "sha": "4363d15909d7bfb8769f596f96621808fb176021"
+        }
+      ],
+      "contentCheckedAt": "2026-12-07T10:07:23+08:00"
+    },
+    {
+      "title": "Strata 本地 AI 运行工具",
+      "category": "AI 与智能体",
+      "features": "在桌面或终端运行本地模型，并向编码工具提供兼容 API。",
+      "overview": "Strata 是本地模型运行工具，提供桌面聊天应用和终端入口。用户可下载适合自己硬件的模型，在本机运行聊天、编码和图像相关任务；它通过兼容 OpenAI 与 Anthropic 的接口连接 Codex、Claude Code 等工具。",
+      "deployment": "可从官方 Release 下载 Windows、Linux 或 macOS 安装包，启动后选择模型；终端用户可按官方指南安装并运行 strata launch。连接编码工具时参考 strata connect 的设置说明。",
+      "reason": "适合希望在自有电脑上使用模型并接入编码工具的用户，例如把本地推理服务连接到现有 CLI 工作流。",
+      "caution": "模型包大小和运行速度取决于内存、显卡及量化版本；项目列出的硬件支持有平台和实验性差异，下载前应按官方硬件指南选择合适模型。",
+      "repo": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "rank": 2,
+      "stars": 2852,
+      "language": "C++",
+      "contentSources": [
+        {
+          "url": "https://github.com/Niko1221/Strata/blob/main/README.md",
+          "sha": "c4b8cf77b7048c6613fa819a83ba19b9ec749d90"
+        }
+      ],
+      "contentCheckedAt": "2026-12-06T10:05:34+08:00"
+    },
+    {
+      "title": "Bitcoin Core 节点软件",
+      "category": "金融工具",
+      "features": "运行比特币全节点，下载并验证区块与交易，可选钱包和图形界面。",
+      "overview": "Bitcoin Core 连接比特币点对点网络，下载并完整验证区块及交易。项目同时包含可选的钱包和图形界面，是运行和开发比特币节点软件的主要代码库；仓库的 master 分支用于集成与开发。",
+      "deployment": "普通用户可从 Bitcoin Core 官方下载页面获取可直接使用的稳定二进制版本；开发者可参考仓库 doc 目录按平台编译源码。钱包和图形界面属于可选构建组件。",
+      "reason": "适合需要自行验证链上数据、运行全节点或研究比特币协议的用户与开发者，例如在本机独立校验收到的交易。",
+      "caution": "仓库 master 分支虽持续构建测试，但官方不保证完全稳定；实际使用宜选择正式发布版本。节点需下载和验证链上数据，涉及磁盘、网络与运行维护成本。",
+      "repo": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "rank": 3,
+      "stars": 573,
+      "language": "C++",
+      "contentSources": [
+        {
+          "url": "https://github.com/bitcoin/bitcoin/blob/master/README.md",
+          "sha": "cfabb7f6723b0fb1cc30db62c776875b868f42a1"
+        }
+      ],
+      "contentCheckedAt": "2026-12-05T09:58:15+08:00"
+    },
+    {
+      "title": "OpenUI 生成式界面框架",
+      "category": "前端与设计",
+      "features": "让模型输出受控的结构化界面，在多种前端和聊天渠道中逐步渲染。",
+      "overview": "OpenUI 围绕适合流式输出的 OpenUI Lang 构建生成式界面框架。开发者定义可用组件并生成模型提示，框架再将模型输出逐步渲染为交互界面。核心层与前端框架解耦，除 React、Vue 等运行时，也支持原生移动界面及聊天平台的交互卡片。",
+      "deployment": "可用官方 CLI 创建带流式渲染的示例应用，再定义组件库并接入模型。已有项目可按框架选运行时；聊天机器人可按文档接入相应渠道包。",
+      "reason": "适合希望在助手或业务应用中生成图表、表单和交互消息的团队，例如让客服机器人在聊天平台返回可操作卡片。",
+      "caution": "模型输出仍受预先定义的组件约束，各运行时和渠道的预制能力不同。README 中的 Token 节省比例来自项目基准，不代表所有应用。项目明确声明没有官方加密货币。",
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "rank": 4,
+      "stars": 1306,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/thesysdev/openui/blob/main/README.md",
+          "sha": "d96fc5649935b5d34b566fedfa9c1e3033b017b5"
+        }
+      ],
+      "contentCheckedAt": "2026-12-08T10:01:56+08:00"
+    },
+    {
+      "title": "Infisical 密钥与安全基础设施",
+      "category": "安全与隐私",
+      "features": "集中管理应用密钥、证书和特权访问，并提供泄露扫描与同步。",
+      "overview": "Infisical 是面向团队的开源安全基础设施平台。它将应用密钥和环境配置集中管理，支持版本记录、轮换和同步；平台还覆盖密钥泄露扫描、证书生命周期、加密密钥管理及特权访问，供开发与运维流程按权限接入。",
+      "deployment": "可注册托管服务，或按官方自托管指南部署；本地试用需 Git 与 Docker，复制示例环境文件后用 Compose 启动。仅做泄露扫描时可单独使用 CLI。",
+      "reason": "适合需要在多个环境统一管理机密配置的团队，例如将应用密钥同步到部署平台并追踪轮换；证书与特权访问能力可按需求选用。",
+      "caution": "仓库的 ee 目录包含需许可证的企业功能，不能把所有能力视为免费版可用；自托管须维护服务和密钥保护。安全漏洞应按官方私密披露渠道报告。",
+      "repo": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "rank": 5,
+      "stars": 582,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/Infisical/infisical/blob/main/README.md",
+          "sha": "a35a3d0ab31ae75a85e75e19e8c5e941c196212e"
+        }
+      ],
+      "contentCheckedAt": "2026-12-05T09:58:15+08:00"
+    },
+    {
+      "title": "Basalt Blackwell 本地推理引擎",
+      "category": "AI 与智能体",
+      "features": "在 NVIDIA Blackwell 设备上运行指定大模型，提供 OpenAI 与 Anthropic 兼容服务。",
+      "overview": "Basalt 是面向 NVIDIA Blackwell 的本地大模型推理引擎，可将混合专家模型中放不进显存的部分放在系统内存，并可使用多张 GPU。它提供 Web 界面与兼容 OpenAI、Anthropic 的服务端，支持 README 所列的模型与打包格式。",
+      "deployment": "需要 Blackwell GPU、CUDA 13 及相应系统环境。可下载官方 Linux 或 Windows Release，或按 README 从源码构建，取得兼容模型包后配置并启动服务。",
+      "reason": "适合已有 Blackwell 工作站或 DGX Spark、希望在本机向应用提供模型 API 的开发者，例如为编码工具部署兼容模型服务。",
+      "caution": "硬件范围较窄；Windows on Arm 的 RTX Spark 路径需源码构建。预编译 Linux 包要求较新 glibc 与 C++ 运行库，Ubuntu 22.04 可考虑源码构建或容器。",
+      "repo": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "rank": 6,
+      "stars": 523,
+      "language": "C++",
+      "contentSources": [
+        {
+          "url": "https://github.com/jesdga95/basalt/blob/main/README.md",
+          "sha": "c7be706a9c4150801e4b6ec084ce60720203d73d"
+        }
+      ],
+      "contentCheckedAt": "2026-12-08T10:01:56+08:00"
+    },
+    {
+      "title": "Magnitude 本地模型推理引擎",
+      "category": "AI 与智能体",
+      "features": "把模型分布在显卡、内存和 SSD 上运行，并连接现有编码智能体。",
+      "overview": "Magnitude 是开源的本地模型推理引擎，将模型的不同部分放在 GPU、系统内存与 SSD 上，让较大的开源模型也可在普通 Mac 或 PC 上运行。项目提供针对设备的内核优化，并支持共享前缀缓存及并发智能体请求，可连接多种现有编码智能体。",
+      "deployment": "可按官方 README 下载 macOS、Windows 或 Linux 安装包；服务器场景另有 CLI 和 Docker 指南。安装后选择模型，并按文档连接 Pi、OpenCode、Codex 等客户端。",
+      "reason": "适合已有电脑、希望在本机运行模型并供编码智能体调用的开发者，例如让多个本地智能体共享同一推理服务。",
+      "caution": "虽支持多种 GPU 与纯 CPU，实际可运行模型、速度及内存和 SSD 占用仍受硬件限制；README 的性能图是项目基准，不等于所有设备表现。",
+      "contentSources": [
+        {
+          "url": "https://github.com/magnitudedev/magnitude/blob/main/README.md",
+          "sha": "4de19c4d7300fec2bef8406836f382df181be360"
+        }
+      ],
+      "contentCheckedAt": "2026-12-08T10:01:56+08:00",
+      "isNew": true,
+      "repo": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "rank": 7,
+      "stars": 1026,
+      "language": "Rust"
+    },
+    {
+      "title": "Unsloth 模型运行与训练平台",
+      "category": "AI 与智能体",
+      "features": "提供桌面应用、Web 界面和代码库，用于本地模型运行、微调与导出。",
+      "overview": "Unsloth 提供桌面应用、Studio Web 界面和代码版 Core，覆盖本地语言及多模态模型的运行、训练、微调与导出。README 还介绍模型服务 API、接入编码智能体、浏览器操作及文件访问沙箱等能力，供不同硬件和工作方式选择。",
+      "deployment": "可从官方 Release 下载 Windows、macOS 或 Linux 桌面版，也可按文档选择 Docker、Studio 或代码版。安装后选择兼容模型与设备，按界面或指南开始推理或训练。",
+      "reason": "适合希望在个人工作站训练或运行开源模型的开发者，例如用现有数据微调模型后导出并接入应用或编码智能体。",
+      "caution": "模型及训练方式对设备和显存要求各异；README 中性能数字是项目宣称结果，不保证各环境复现。将本地模型接入工具调用或远程访问时，应核对沙箱和网络设置。",
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "rank": 8,
+      "stars": 483,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/unslothai/unsloth/blob/main/README.md",
+          "sha": "1399db9020553ecff8beba42c7de64a19f2f59f5"
+        }
+      ],
+      "contentCheckedAt": "2026-12-08T10:01:56+08:00"
+    },
+    {
+      "title": "oMLX Mac 本地模型服务",
+      "category": "AI 与智能体",
+      "features": "在 Apple Silicon Mac 上运行本地模型，提供连续批处理和分层 KV 缓存。",
+      "overview": "oMLX 是面向 Apple Silicon 的本地模型推理服务，提供菜单栏应用、管理界面和 OpenAI 兼容 API。它可同时服务多个模型请求，通过连续批处理及内存与 SSD 两级 KV 缓存复用上下文，并支持文本、视觉、嵌入和重排序模型。",
+      "deployment": "需 macOS 15 以上和 Apple Silicon；可下载官方 DMG，按欢迎页设置模型目录并启动服务，也可通过 Homebrew 或源码安装。已有 OpenAI 兼容客户端可连接本地 API。",
+      "reason": "适合希望在 Mac 上为编码智能体或本地应用提供模型服务的开发者，例如让多个客户端复用同一模型服务器与缓存。",
+      "caution": "模型速度和内存占用取决于硬件及模型；部分模型家族需要原生 Metal 内核，否则会回退到较慢路径。多 Mac 推理仍属实验能力，部署前核对兼容性。",
+      "repo": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "rank": 9,
+      "stars": 305,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/jundot/omlx/blob/main/README.md",
+          "sha": "0566c216f21f8bc71111b669c0c0607e98ccffc5"
+        }
+      ],
+      "contentCheckedAt": "2026-12-07T10:07:23+08:00"
+    },
+    {
+      "title": "Awesome Remote Job 远程工作资料清单",
+      "category": "职业与工作",
+      "features": "汇集远程工作求职、招聘网站、团队工具和法律财务等参考资料。",
+      "overview": "Awesome Remote Job 是人工整理的远程工作资源清单，不是招聘平台或职位数据库。README 按文章、书籍、招聘网站、远程办公公司、社区、工具以及法律财务等主题组织链接，并提供简体中文等语言版本，便于读者按主题查找资料。",
+      "deployment": "直接在 GitHub 阅读 README 和目录，按主题打开外部链接；需要中文可切换仓库中的 README.zh.md。无需安装软件，贡献链接需按仓库贡献指南提交。",
+      "reason": "适合准备远程求职或建设分布式团队的人，例如先比较远程招聘渠道，再查阅面试、沟通工具和财务相关资料。",
+      "caution": "这是外部链接合集，职位、公司政策及法律财务内容可能变化，仓库不保证每个链接仍有效或适用于所在地区；具体信息应到原站核实。",
+      "contentSources": [
+        {
+          "url": "https://github.com/lukasz-madon/awesome-remote-job/blob/master/README.md",
+          "sha": "8c9c6dae92850de7e5d30a9c4ff7fe6f59780627"
+        }
+      ],
+      "contentCheckedAt": "2026-12-08T10:01:56+08:00",
+      "isNew": true,
+      "repo": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "rank": 10,
+      "stars": 1780,
+      "language": "未标注"
+    }
+  ]
+}
