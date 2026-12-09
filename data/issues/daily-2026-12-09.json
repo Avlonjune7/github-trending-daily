@@ -1,0 +1,229 @@
+{
+  "id": "daily-2026-12-09",
+  "period": "daily",
+  "date": "2026-12-09",
+  "collectedAt": "2026-12-09T09:57:32+08:00",
+  "title": "GitHub 热榜日报 · 官方前十",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "note": "北京时间 2026-12-09 09:57 读取 GitHub 官方 Trending 日榜，页面显示 21 个条目，仅收录原始顺序前 10 名；stars 为页面当时显示的 stars today，并非北京时间自然日结算。跨日期重复上榜正常保留。未取得符合本期日期与数值约束的同期历史快照，省略 metrics，增长率保持缺失，不以当前总 Star 估算。分类均复用历史名称。项目介绍依据官方仓库文档，Elasticsearch 使用实际 README.asciidoc；首次收录或文档变化的项目已重新核验；未逐项安装实测。",
+  "projects": [
+    {
+      "title": "Chrome DevTools 智能体调试接口",
+      "category": "开发工具",
+      "features": "让编码智能体经 MCP 或 CLI 操作 Chrome，并查看调试与性能信息。",
+      "overview": "Chrome DevTools for agents 将 Chrome 调试能力提供给编码智能体，可通过 MCP 服务或 CLI 操作浏览器。它结合 DevTools 性能追踪、网络和控制台检查、截图，以及 Puppeteer 页面自动化，帮助智能体复现问题并分析页面表现。",
+      "deployment": "需要 Node.js LTS、npm 和受支持的 Chrome。可按 README 把 npx 启动命令加入 MCP 客户端；也能全局安装包后用 CLI 操作，或按宿主安装附带技能。",
+      "reason": "适合前端开发者让智能体检查网络请求、控制台错误和页面性能，例如录制性能追踪后定位加载瓶颈。",
+      "caution": "MCP 客户端可读取并修改所连接浏览器的数据，应避免暴露敏感会话。官方仅保证 Chrome 和 Chrome for Testing；使用统计默认开启，性能工具也可能查询 CrUX 数据，均可按文档配置。",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "rank": 1,
+      "stars": 398,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md",
+          "sha": "aa8b37a5b9cfc21c058ff690e0ba03034be8b8d7"
+        }
+      ],
+      "contentCheckedAt": "2026-12-09T09:58:26+08:00",
+      "isNew": true
+    },
+    {
+      "title": "Helm Kubernetes 应用包管理器",
+      "category": "开发工具",
+      "features": "用 Chart 打包、安装并管理 Kubernetes 应用及其发布版本。",
+      "overview": "Helm 是 Kubernetes 应用的包管理工具。它把预配置的资源模板封装为 Chart，客户端渲染模板并与 Kubernetes API 通信，让团队能够查找、共享、安装和管理应用发布，同时保留可重复的部署定义。",
+      "deployment": "先准备可访问的 Kubernetes 集群，再从官方 Release 或系统包管理器安装 Helm 客户端；按官方快速入门查找 Chart、配置参数并安装到集群。",
+      "reason": "适合在多个 Kubernetes 环境部署同一应用的运维和平台团队，例如把服务及其配置整理成 Chart 供测试与生产环境复用。",
+      "caution": "Chart 模板和参数需与目标集群版本、权限及资源配置匹配；安装前应审查第三方 Chart。README 说明 Helm v4 为当前稳定线，旧版本支持期应另行核对。",
+      "repo": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "rank": 2,
+      "stars": 23,
+      "language": "Go",
+      "isNew": true,
+      "contentSources": [
+        {
+          "url": "https://github.com/helm/helm/blob/main/README.md",
+          "sha": "d581ceac30626558133fec988223f110126b5516"
+        }
+      ],
+      "contentCheckedAt": "2026-12-09T09:58:26+08:00"
+    },
+    {
+      "title": "ICM Architect 智能体工作区技能",
+      "category": "开发工具",
+      "features": "用目录、编号步骤与 Markdown 状态文件搭建可理解的智能体工作区。",
+      "overview": "icm-architect 是遵循 Agent Skills 格式的工作区设计技能，可从流程描述搭建 ICM 目录结构，或审查并迁移现有文件夹。它用编号目录表达顺序、层级限定上下文、普通 Markdown 记录状态，并通过每步检查和无记忆走查验证结构。",
+      "deployment": "将 icm-architect 文件夹放入所用智能体的技能目录，按 README 的宿主路径安装，然后让智能体设计或重组工作区。可选 Python 标准库脚本用于检查链接、生成索引等。",
+      "reason": "适合希望用可读文件组织研究、文档或多阶段工作流的个人与团队，例如把现有资料整理成可逐步执行和检查的目录。",
+      "caution": "这是一套文件组织方法，不保证目录化后任务质量自动提升；重组现有仓库涉及迁移与链接调整，README 规定先给出迁移图供审批，再逐项验证。",
+      "repo": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "rank": 3,
+      "stars": 1709,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/RinDig/icm-architect/blob/main/README.md",
+          "sha": "4363d15909d7bfb8769f596f96621808fb176021"
+        }
+      ],
+      "contentCheckedAt": "2026-12-07T10:07:23+08:00"
+    },
+    {
+      "title": "Ruflo 智能体协作工具",
+      "category": "开发工具",
+      "features": "为 Claude Code、Codex 等编码智能体添加任务协作、记忆与 MCP 接口。",
+      "overview": "Ruflo 是围绕编码智能体的执行与协作层。它通过项目初始化添加代理、钩子、记忆和 MCP 服务，并提供多代理协作、任务监控及可选插件。README 还介绍桌面控制台和手机连接器，可查看任务状态或远程进入工作区。",
+      "deployment": "在项目目录按 README 使用 npx 初始化，再启动 Claude Code，或将其 MCP 服务接入 Codex 等客户端。Windows 原生终端使用 npx 路径；手机连接器需另行安装和配对。",
+      "reason": "适合已有编码智能体、需要组织多步骤开发任务的团队或个人，例如让多个代理审查仓库并在控制台核对执行记录与测试结果。",
+      "caution": "初始化会写入项目代理与钩子文件，应先审查差异；不同插件需额外配置。手机连接默认只读，开启完整访问后可操作终端，配对码应视为密码并妥善管理。",
+      "repo": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "rank": 4,
+      "stars": 129,
+      "language": "TypeScript",
+      "isNew": true,
+      "contentSources": [
+        {
+          "url": "https://github.com/ruvnet/ruflo/blob/main/README.md",
+          "sha": "64cccfeb19a67553e04f549ad8b969af059b3705"
+        }
+      ],
+      "contentCheckedAt": "2026-12-09T09:58:26+08:00"
+    },
+    {
+      "title": "Prettier 代码格式化工具",
+      "category": "开发工具",
+      "features": "按统一规则重排多种语言和标记文件，减少人工格式争议。",
+      "overview": "Prettier 是带固定风格倾向的代码格式化器。它解析源码并按自己的规则重新输出，同时处理行宽和换行，支持 JavaScript、TypeScript、CSS、HTML、Markdown、YAML 等格式，可接入编辑器保存动作、提交前检查和 CI。",
+      "deployment": "按官方安装文档把 Prettier 加入项目并运行 CLI；也可安装编辑器集成或设置保存时格式化。已有代码库可先选定配置并分批处理文件。",
+      "reason": "适合多人维护的前端或文档仓库，例如在 CI 检查格式，让代码评审集中讨论行为和设计，而不是空格与换行。",
+      "caution": "格式化会改写原文件的排版，首次全库执行可能产生大量差异；应与团队约定版本和配置，先检查拟修改范围。它不替代语义检查或测试。",
+      "repo": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "rank": 5,
+      "stars": 19,
+      "language": "JavaScript",
+      "isNew": true,
+      "contentSources": [
+        {
+          "url": "https://github.com/prettier/prettier/blob/main/README.md",
+          "sha": "c490a3c445bc388f6a553dea4f73cf49413d538a"
+        }
+      ],
+      "contentCheckedAt": "2026-12-09T09:58:26+08:00"
+    },
+    {
+      "title": "Flux Kubernetes GitOps 工具",
+      "category": "监控与运维",
+      "features": "持续同步 Kubernetes 集群与 Git 或 OCI 配置源，并自动更新部署。",
+      "overview": "Flux v2 通过 Kubernetes 控制器持续对照 Git 仓库、OCI 制品等配置源，将声明式配置应用到集群，并可在新版本出现时自动更新部署配置。它由 GitOps Toolkit 的源、Kustomize、Helm、通知及镜像自动化组件组成，支持多租户和多个仓库。",
+      "deployment": "需要可管理的 Kubernetes 集群和配置源。按官方入门指南安装并引导 Flux 连接仓库，再用仓库中的声明式清单部署示例应用；高级场景可接入 Helm、镜像自动化和 SOPS。",
+      "reason": "适合需要让多个集群环境持续遵循版本化配置的平台团队，例如把服务配置提交到 Git 后由控制器自动同步并追踪变更。",
+      "caution": "自动同步会把错误配置带入集群，生产环境应审查权限、密钥处理及变更流程；镜像自动化与多租户能力需要额外配置，不能把安装控制器视为完成治理。",
+      "repo": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "rank": 6,
+      "stars": 13,
+      "language": "Go",
+      "isNew": true,
+      "contentSources": [
+        {
+          "url": "https://github.com/fluxcd/flux2/blob/main/README.md",
+          "sha": "5d22e3a5f06668d9f58fb83d16fcf0ecdccee196"
+        }
+      ],
+      "contentCheckedAt": "2026-12-09T09:58:26+08:00"
+    },
+    {
+      "title": "AI Engineering from Scratch 实作课程",
+      "category": "教育与文化",
+      "features": "用逐步实作课程学习模型内部、检索管线与智能体运行机制。",
+      "overview": "AI Engineering from Scratch 是开源的 AI 工程学习资料，围绕模型基础、检索系统和智能体构建安排分阶段课程。每课强调先实现小型版本、运行测试并观察失败，再对照生产工具；仓库提供学习路径、可运行代码和项目练习。",
+      "deployment": "可在项目网站按学习路径阅读，也可克隆仓库在本地运行示例代码；README 还提供供编码智能体调用的教学技能。选择课程前按指南准备对应语言与开发环境。",
+      "reason": "适合希望理解 AI 系统内部原理的开发者，例如从零实现简单智能体循环，再对照现成 SDK 的工具调用方式。",
+      "caution": "课程覆盖 Python、TypeScript 等多种语言，具体章节有不同前置知识与环境要求；示例偏教学用途，不能未经评估直接当作生产组件。README 的课程数量会继续变化。",
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "rank": 7,
+      "stars": 219,
+      "language": "Python",
+      "isNew": true,
+      "contentSources": [
+        {
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/README.md",
+          "sha": "3d5546681766dc2267401bb6cc05fa0c9d204380"
+        }
+      ],
+      "contentCheckedAt": "2026-12-09T09:58:26+08:00"
+    },
+    {
+      "title": "OpenUI 生成式界面框架",
+      "category": "前端与设计",
+      "features": "让模型输出受控的结构化界面，在多种前端和聊天渠道中逐步渲染。",
+      "overview": "OpenUI 围绕适合流式输出的 OpenUI Lang 构建生成式界面框架。开发者定义可用组件并生成模型提示，再将模型输出逐步渲染为交互界面。核心层与前端框架解耦，支持多种 Web 和原生移动运行时，也可在聊天平台生成交互卡片。",
+      "deployment": "可用官方 CLI 创建带流式渲染的示例应用，再定义组件库并接入模型。已有项目可按框架选运行时；聊天机器人可按文档接入相应渠道包。",
+      "reason": "适合希望在助手或业务应用中生成图表、表单和交互消息的团队，例如让客服机器人在聊天平台返回可操作卡片。",
+      "caution": "模型输出仍受预先定义的组件约束，各运行时和渠道的预制能力不同。README 中的 Token 节省比例来自项目基准，不代表所有应用。项目明确声明没有官方加密货币。",
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "rank": 8,
+      "stars": 1187,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/thesysdev/openui/blob/main/README.md",
+          "sha": "636d2981906472cec032940248b5f2656ae1611f"
+        }
+      ],
+      "contentCheckedAt": "2026-12-09T09:58:26+08:00"
+    },
+    {
+      "title": "Elasticsearch 搜索与分析引擎",
+      "category": "信息检索",
+      "features": "存储并检索大量文档，支持全文、向量搜索与日志分析。",
+      "overview": "Elasticsearch 是分布式搜索与分析引擎，也可作为可扩展数据存储和向量数据库。它面向大规模数据提供接近实时的全文与向量检索，支持日志、指标和安全事件等分析场景，并可为检索增强生成应用提供查询能力。",
+      "deployment": "可选择 Elastic Cloud 托管服务，或从官方渠道下载自管版本。README 提供基于 Docker 的本地 Elasticsearch 与 Kibana 体验路径，正式部署需另按生产文档规划集群。",
+      "reason": "适合需要跨大量文档快速搜索或集中分析日志的团队，例如为应用构建全文检索，同时对运行日志做查询与聚合。",
+      "caution": "官方明确标注快速本地脚本仅供开发测试，不能作为生产部署。试用许可证到期会回到 Basic 级别；自管集群还需考虑资源、备份、权限及版本升级。",
+      "repo": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "rank": 9,
+      "stars": 18,
+      "language": "Java",
+      "isNew": true,
+      "contentSources": [
+        {
+          "url": "https://github.com/elastic/elasticsearch/blob/main/README.asciidoc",
+          "sha": "3164cd7d02f5fa19c4a8dba10cec799c1088b87d"
+        }
+      ],
+      "contentCheckedAt": "2026-12-09T09:58:26+08:00"
+    },
+    {
+      "title": "JavaScript 服务端运行时",
+      "category": "开发工具",
+      "language": "JavaScript",
+      "features": "用于浏览器之外执行 JavaScript 的运行时，支撑网络服务、命令行和构建工具。",
+      "overview": "Node.js 是跨平台的 JavaScript 运行时。官方仓库维护运行时源码、构建说明与各发布线，开发者通常安装官方二进制来运行服务、脚本和工具链，也可以参与底层实现；它提供运行环境，本身不是具体业务框架。",
+      "deployment": "从 Node.js 官方下载页选择适合平台的发布版本，生产环境优先评估 LTS，再按应用要求安装依赖与运行脚本。只有开发运行时本身才需按构建文档编译源码。",
+      "reason": "适合构建网络服务、脚本工具或运行前端构建链。维护老项目时应先核对版本支持范围与依赖兼容性，而不是直接追随最新开发分支。",
+      "caution": "发布线的稳定性和支持周期不同。README 将 Alpha、Current 主要定位于库作者和 CI，Nightly 自动构建且未经同等级测试；升级前应核对依赖兼容性与安全公告。",
+      "repo": "nodejs/node",
+      "url": "https://github.com/nodejs/node",
+      "rank": 10,
+      "stars": 45,
+      "contentSources": [
+        {
+          "url": "https://github.com/nodejs/node/blob/main/README.md",
+          "sha": "c6ab94e124c6d140f71dee1262841cd7e3cae132"
+        }
+      ],
+      "contentCheckedAt": "2026-12-09T09:58:26+08:00",
+      "isNew": true
+    }
+  ]
+}
