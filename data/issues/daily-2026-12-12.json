@@ -1,0 +1,225 @@
+{
+  "id": "daily-2026-12-12",
+  "period": "daily",
+  "date": "2026-12-12",
+  "collectedAt": "2026-12-12T10:02:33+08:00",
+  "title": "GitHub 热榜日报 · 官方前十",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "note": "北京时间 2026-12-12 10:02 读取 GitHub 官方 Trending 日榜，页面显示 15 个条目，仅收录原始顺序前 10 名；stars 为页面当时显示的 stars today，并非北京时间自然日结算。跨日期重复上榜正常保留。未取得符合本期日期与数值约束的同期历史快照，省略 metrics，增长率保持缺失，不以当前总 Star 估算。Cloudflare 安全审计技能主要处理代码安全，既有分类不匹配，新增可复用的「安全与隐私」分类。项目介绍依据官方 README，首次收录和 README 更新的项目已核验，未逐项安装实测。",
+  "projects": [
+    {
+      "title": "Context Mode 智能体上下文管理插件",
+      "category": "开发工具",
+      "features": "将工具输出保存在本地索引，只把所需片段送入编码智能体上下文。",
+      "overview": "Context Mode 是供多种编码智能体使用的本地插件。它把文件、命令和网页结果保存在按项目划分的 SQLite 索引中，智能体通过搜索或代码模式提取需要的片段，减少原始工具输出占用上下文窗口；另有独立的托管 Gateway 产品。",
+      "deployment": "按 README 选择所用编码智能体的安装步骤；Codex 路径需安装插件并一次性设置钩子。插件要求 Node 24.15.0 及以上，Windows 还需 Git for Windows。",
+      "reason": "适合经常处理大段日志、代码搜索或网页资料的编码工作流，例如先索引完整输出，再只把与故障相关的行交给智能体分析。",
+      "caution": "插件的本地索引仍需管理磁盘与敏感数据；其执行功能在宿主机以当前用户权限运行，并非隔离系统沙箱。README 所列性能数字来自项目基准，托管 Gateway 是另一个需要订阅的服务。",
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "rank": 1,
+      "stars": 468,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/mksglu/context-mode/blob/main/README.md",
+          "sha": "3a328be7d8a7da75706aaa4ff4a86ff3de8f746b"
+        }
+      ],
+      "contentCheckedAt": "2026-12-12T10:03:59+08:00"
+    },
+    {
+      "title": "Cloudflare 编码智能体安全审计技能",
+      "category": "安全与隐私",
+      "features": "让编码智能体审计代码库、复查变更，并对发现的问题进行独立核验。",
+      "overview": "security-audit 是 Cloudflare 发布的编码智能体技能。它可对整个仓库做分单元代码审计，建立基线后在 CI 中复查后续差异，还提供隔离的六阶段验证流程；报告包含攻击路径、影响、修复建议与独立复核结果。",
+      "deployment": "将仓库中的技能目录完整复制到支持技能和子代理的编码工具，按 README 在目标仓库提出安全审计、分支变更复查或威胁模型请求；部分模式还需 Node.js、git 和只读代理命令。",
+      "reason": "适合希望把代码审计纳入开发流程的团队，例如先建立仓库安全基线，再检查每次合并请求是否引入新的风险。",
+      "caution": "默认审计只阅读代码，发现是待确认线索而非已证实漏洞；六阶段运行目标代码时必须有严格的操作系统沙箱，否则保持“待验证”。耗时、模型费用及结果覆盖率随仓库和运行方式变化。",
+      "isNew": true,
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "rank": 2,
+      "stars": 462,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/cloudflare/security-audit-skill/blob/main/README.md",
+          "sha": "fb9ea87ae968976196ec24a0a4ac06a9f2eb2c2d"
+        }
+      ],
+      "contentCheckedAt": "2026-12-12T10:03:59+08:00"
+    },
+    {
+      "title": "LangBot 多平台聊天智能体平台",
+      "category": "AI 与智能体",
+      "features": "把模型与工作流接入多种即时通信平台，统一管理聊天机器人。",
+      "overview": "LangBot 是面向即时通信平台的开源 AI 智能体平台，可把模型、知识库和工作流连接到 Slack、Discord、Telegram、微信等渠道。它提供 Web 管理面板、调试聊天与多机器人配置，适用于社区答疑、团队协作和客户支持。",
+      "deployment": "可使用 LangBot Cloud，也可按 README 的自托管安装器或 Docker Compose 部署，再在面板选择聊天平台、配置模型并发送测试消息。",
+      "reason": "适合需要在多个聊天平台提供同一类助手的团队，例如让社区机器人参考文档回答新人问题，或在企业聊天中处理常见请求。",
+      "caution": "各消息平台需要相应接入权限；模型调用、插件与托管方案可能有费用或限制。部分自动化流程需按实际权限与触发条件测试，不能把示例视作已配置的生产方案。",
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "rank": 3,
+      "stars": 1556,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/langbot-app/LangBot/blob/master/README.md",
+          "sha": "5f80b51b7a061bcd86ea26c56fc9d8b43929d6c8"
+        }
+      ],
+      "contentCheckedAt": "2026-12-12T10:03:59+08:00"
+    },
+    {
+      "title": "World Monitor 全球资讯监测面板",
+      "category": "资讯与监测",
+      "features": "聚合新闻与地缘、市场及基础设施信号，提供多端态势看板。",
+      "overview": "World Monitor 将全球新闻、地缘事件、市场和基础设施相关数据汇集到地图与仪表盘中，并提供 AI 摘要和跨数据流关联视图。项目包含多个主题网站、桌面应用、终端看板、CLI 与 SDK，便于用户从不同入口查看公开信号。",
+      "deployment": "可直接访问官方 Web 应用，或下载 Windows、macOS、Linux 桌面版；终端用户可用 npm 包。自托管完整服务需按 README 的 Docker 指南配置，开发环境要求 Node.js 24。",
+      "reason": "适合需要集中浏览公开资讯的研究人员和分析人员，例如同时查看某地区新闻、基础设施变化与市场事件，再到原始来源核实线索。",
+      "caution": "聚合及 AI 摘要不能替代原始消息核验；部分数据源和功能需要额外凭据。桌面、Web 与终端入口的能力并非完全一致，自托管还需维护数据源及服务。",
+      "repo": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "rank": 4,
+      "stars": 675,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/koala73/worldmonitor/blob/main/README.md",
+          "sha": "31f6b899f0e05caaeea2d0d59db8290291a64b51"
+        }
+      ],
+      "contentCheckedAt": "2026-12-11T09:59:18+08:00"
+    },
+    {
+      "title": "Khazix Skills 智能体技能合集",
+      "category": "AI 与智能体",
+      "features": "汇集多模型协作、目标规划、磁盘分析和资讯查询等七项技能。",
+      "overview": "Khazix Skills 是遵循 Agent Skills 结构的七项中文智能体技能集合，涵盖多模型协作、任务规划、磁盘空间分析、AI 资讯查询、文档整理、横纵分析和写作。各技能为可单独加载的指令集，并带有部分脚本与参考资料。",
+      "deployment": "在支持 Agent Skills 的 Claude Code、Codex 等工具中，选定仓库下的具体技能目录并完整安装；可让智能体按 README 安装，或手动复制整个目录到客户端的 skills 路径。",
+      "reason": "适合想给现有编码或通用智能体补充专项工作流的个人，例如在任务前做目标规划，或让代理协助盘点本机磁盘空间。",
+      "caution": "各技能依赖的文件读写、联网和本机工具权限不同，纯网页聊天环境未必可用。安装须包含整个技能目录，并在赋予磁盘操作、联网调研或文件修改权限前核对指令与脚本。",
+      "isNew": true,
+      "repo": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "rank": 5,
+      "stars": 178,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/KKKKhazix/khazix-skills/blob/main/README.md",
+          "sha": "afe3f5639c7eea67b717288f53d4bc5d6ecec7d2"
+        }
+      ],
+      "contentCheckedAt": "2026-12-12T10:03:59+08:00"
+    },
+    {
+      "title": "Hindsight 智能体长期记忆系统",
+      "category": "AI 与智能体",
+      "features": "为智能体保存、检索和反思长期记忆，连接现有模型应用。",
+      "overview": "Hindsight 是面向智能体的长期记忆系统，围绕 retain、recall 和 reflect 三种操作保存经历、检索相关记忆，并生成结合已有记忆的回答。它提供记忆库、客户端及模型调用封装，可接入现有智能体，支持自托管与托管服务。",
+      "deployment": "可按 README 用 Docker 启动本地服务并配置模型提供方，也可安装 Python 嵌入式版本或使用托管 API。随后通过 Python、Node.js 等客户端把记忆操作接入应用。",
+      "reason": "适合需要跨会话记住用户偏好和历史交互的智能体开发者，例如让客服助手在后续对话中检索已记录的处理过程。",
+      "caution": "记忆质量依赖输入、模型和检索配置，不能把项目基准结果视作所有场景表现。自托管生产环境需维护存储、权限和监控；托管服务按使用量计费。",
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "rank": 6,
+      "stars": 1279,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/hindsightai/hindsight/blob/main/README.md",
+          "sha": "2f7a33856ca20af2883c34090ba591b0c9169352"
+        }
+      ],
+      "contentCheckedAt": "2026-12-10T10:04:50+08:00"
+    },
+    {
+      "title": "Salesforce 智能体开发技能库",
+      "category": "开发工具",
+      "features": "提供 Salesforce 应用开发的智能体技能、插件与示例项目。",
+      "overview": "sf-skills 是 Salesforce 及社区维护的智能体技能与插件集合，覆盖 Agentforce、Lightning、Flow、Apex、SOQL 和权限配置等开发环节。独立技能可由支持 Agent Skills 的工具加载，插件则把技能与代理、钩子、命令或 MCP 等能力打包。",
+      "deployment": "可按 README 在 Agentforce Vibes 中使用自动安装的技能，或为 Claude Code、Codex 安装相应开发插件；支持技能格式的其他客户端可按文档添加独立技能。",
+      "reason": "适合开发 Salesforce 应用的团队，例如让编码智能体协助创建 Lightning 页面、Flow 自动化和对象字段，并依项目流程审查结果。",
+      "caution": "仓库明确提示技能与插件仍快速变化，名称和目录可能调整，稳定性不同于正式平台 API。插件组件由客户端支持范围决定，使用前核对版本和清单。",
+      "repo": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "rank": 7,
+      "stars": 213,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/forcedotcom/sf-skills/blob/main/README.md",
+          "sha": "6e20479df90b7b06abe99de3829cfd0e01e73da1"
+        }
+      ],
+      "contentCheckedAt": "2026-12-11T09:59:18+08:00"
+    },
+    {
+      "title": "MiniMax Code 编码智能体运行时",
+      "category": "开发工具",
+      "features": "提供终端编码智能体、无头 CLI、SDK 和 ACP 编辑器接口。",
+      "overview": "MiniMax Code 是开源的编码智能体与本地运行时，提供交互式终端、CI 无头执行、TypeScript 与 Python SDK 及 ACP 服务。它支持多种模型协议、工具编排、MCP 和会话压缩；仓库还公开了用于并行工作流的 Bunny 协调器预览实现。",
+      "deployment": "可按官方安装器在 macOS、Linux、WSL 或 Windows 安装 CLI，再登录 MiniMax 账户或配置自带模型密钥；也可按兼容 Node.js 版本通过 npm 安装并接入现有项目。",
+      "reason": "适合需要在终端或 CI 中运行编码任务的开发者，例如对工作区执行自动审查，再通过 SDK 接入已有工具。",
+      "caution": "模型服务和 Token Plan 可能产生费用；Alpine 安装器不受支持，npm 方式有明确 Node.js 版本要求。Bunny 仍为预览，公开生产版默认受账户策略限制，不能视为普遍可用。",
+      "repo": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "rank": 8,
+      "stars": 413,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/MiniMax-AI/minimax-code/blob/main/README.md",
+          "sha": "3f6210bf09dda4d493c8fc1d249987ffbfc5ef6b"
+        }
+      ],
+      "contentCheckedAt": "2026-12-11T09:59:18+08:00"
+    },
+    {
+      "title": "PraisonAI 本地智能体框架与工具集",
+      "category": "AI 与智能体",
+      "features": "用 Python 构建智能体、团队与工作流，并可连接本地模型离线运行。",
+      "overview": "PraisonAI 提供 Python 智能体框架及配套机器人、终端编码工具和桌面入口，支持工具、记忆、工作流及多智能体编排。开发者可以选择云端模型，也可通过 Ollama 在自己的电脑运行本地模型。",
+      "deployment": "按 README 安装 praisonai 或轻量核心 praisonaiagents，再配置所选模型提供方并创建 Agent；离线方式先安装 Ollama、下载模型，再指定本地模型运行。桌面版可从仓库发布页获取。",
+      "reason": "适合开发需要私有部署或多代理协作的 AI 应用，例如在本机用模型和工具搭建能执行重复任务的助手。",
+      "caution": "完全离线运行需要提前安装依赖并下载模型，本机性能决定可用模型与速度。使用云端提供方仍需密钥和相应费用；README 中的企业私有 AI 交接能力标为早期访问。",
+      "isNew": true,
+      "repo": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "rank": 9,
+      "stars": 24,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/MervinPraison/PraisonAI/blob/main/README.md",
+          "sha": "e2f36fdc15944d683c52f3e1951a618c207abf3d"
+        }
+      ],
+      "contentCheckedAt": "2026-12-12T10:03:59+08:00"
+    },
+    {
+      "title": "Ponytail 编码智能体简化与审查技能",
+      "category": "开发工具",
+      "features": "引导编码智能体先读代码再选最小改动，并提供差异审查和仓库审计命令。",
+      "overview": "Ponytail 是面向多种编码智能体的提示词与技能套件，核心是先理解现有代码和调用路径，再优先复用现有能力、标准库或最小实现。它还提供代码差异复查、全仓审计和技术债记录等命令。",
+      "deployment": "按 README 为 Claude Code、Codex 等工具安装插件，或使用适配器加载指令；安装后在支持的宿主中调用 /ponytail、/ponytail-review 等命令，具体名称依宿主而异。",
+      "reason": "适合希望约束智能体改动范围的开发者，例如让它在实现功能前检查仓库已有代码，并在提交前审查高风险逻辑。",
+      "caution": "这是辅助智能体决策的指令与工作流，不能保证改动正确或安全；命令支持范围取决于客户端。对安全边界、数据丢失、无障碍和有分支逻辑的测试仍需人工核验。",
+      "isNew": true,
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "rank": 10,
+      "stars": 643,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/DietrichGebert/ponytail/blob/main/README.md",
+          "sha": "2ca603beb184191f633812ce59cd5fcd485f5d26"
+        }
+      ],
+      "contentCheckedAt": "2026-12-12T10:03:59+08:00"
+    }
+  ]
+}
