@@ -1,0 +1,226 @@
+{
+  "id": "daily-2026-12-13",
+  "period": "daily",
+  "date": "2026-12-13",
+  "collectedAt": "2026-12-13T10:03:26+08:00",
+  "title": "GitHub 热榜日报 · 官方前十",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "note": "北京时间 2026-12-13 10:03 读取 GitHub 官方 Trending 日榜，页面显示 12 个条目，仅收录原始顺序前 10 名；stars 为页面当时显示的 stars today，并非北京时间自然日结算。跨日期重复上榜正常保留。未取得符合本期日期与数值约束的同期历史快照，省略 metrics，增长率保持缺失，不以当前总 Star 估算。Path of Building 2 是游戏配装规划工具，既有分类不匹配，新增可复用的「游戏工具」分类。项目介绍依据官方 README；首次收录和 README 更新的项目已核验，未逐项安装实测。",
+  "projects": [
+    {
+      "title": "Context Mode 智能体上下文管理插件",
+      "category": "开发工具",
+      "features": "将工具输出保存在本地索引，只把所需片段送入编码智能体上下文。",
+      "overview": "Context Mode 是供多种编码智能体使用的本地插件。它把文件、命令和网页结果保存在按项目划分的 SQLite 索引中，智能体通过搜索或代码模式提取需要的片段，减少原始工具输出占用上下文窗口；另有独立的托管 Gateway 产品。",
+      "deployment": "按 README 选择所用编码智能体的安装步骤；Codex 路径需安装插件并一次性设置钩子。插件要求 Node 24.15.0 及以上，Windows 还需 Git for Windows。",
+      "reason": "适合经常处理大段日志、代码搜索或网页资料的编码工作流，例如先索引完整输出，再只把与故障相关的行交给智能体分析。",
+      "caution": "插件的本地索引仍需管理磁盘与敏感数据；其执行功能在宿主机以当前用户权限运行，并非隔离系统沙箱。README 所列性能数字来自项目基准，托管 Gateway 是另一个需要订阅的服务。",
+      "contentCheckedAt": "2026-12-13T10:04:04+08:00",
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "rank": 1,
+      "stars": 1274,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/mksglu/context-mode/blob/main/README.md",
+          "sha": "85b89dba5c380b5f42eefd56076f24d8028e181a"
+        }
+      ]
+    },
+    {
+      "title": "GPUI Rust 图形界面框架",
+      "category": "前端与设计",
+      "features": "用 Rust 构建跨桌面与 Web 的 GPU 加速原生界面。",
+      "overview": "GPUI 是 Zed 团队开发的 Rust 图形界面框架，以平台图形 API 绘制界面。开发者用 Rust 声明视图、布局和状态，调用通知更新后重新绘制；它支持 macOS、Windows、Linux 和 WebAssembly，并提供组件、异步与测试文档。",
+      "deployment": "先准备目标平台的 Rust 与图形开发环境，再按官方入门指南运行示例并把 gpui crate 接入应用。仓库给出可运行的布局、文本输入和菜单示例。",
+      "reason": "适合需要用 Rust 开发高性能桌面界面的团队，例如编辑器或数据密集型工具，希望直接控制状态更新和绘制。",
+      "caution": "项目仍在 1.0 之前，API 可能出现破坏性变化；不承诺固定最低 Rust 版本。iOS 支持为实验性质，部分平台问题需要在应用根配置可选依赖补丁。",
+      "contentCheckedAt": "2026-12-13T10:04:04+08:00",
+      "isNew": true,
+      "repo": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "rank": 2,
+      "stars": 649,
+      "language": "Rust",
+      "contentSources": [
+        {
+          "url": "https://github.com/zed-industries/gpui/blob/main/README.md",
+          "sha": "b54ace922d5e809edaf399a3d502019758db4be1"
+        }
+      ]
+    },
+    {
+      "title": "LangBot 多平台聊天智能体平台",
+      "category": "AI 与智能体",
+      "features": "把模型与工作流接入多种即时通信平台，统一管理聊天机器人。",
+      "overview": "LangBot 是面向即时通信平台的开源 AI 智能体平台，可把模型、知识库和工作流连接到 Slack、Discord、Telegram、微信等渠道。它提供 Web 管理面板、调试聊天与多机器人配置，适用于社区答疑、团队协作和客户支持。",
+      "deployment": "可使用 LangBot Cloud，也可按 README 的自托管安装器或 Docker Compose 部署，再在面板选择聊天平台、配置模型并发送测试消息。",
+      "reason": "适合需要在多个聊天平台提供同一类助手的团队，例如让社区机器人参考文档回答新人问题，或在企业聊天中处理常见请求。",
+      "caution": "各消息平台需要相应接入权限；模型调用、插件与托管方案可能有费用或限制。部分自动化流程需按实际权限与触发条件测试，不能把示例视作已配置的生产方案。",
+      "contentCheckedAt": "2026-12-13T10:04:04+08:00",
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "rank": 3,
+      "stars": 927,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/langbot-app/LangBot/blob/master/README.md",
+          "sha": "b390a2e752e86848fc5849f91635608090acebd7"
+        }
+      ]
+    },
+    {
+      "title": "ARTEX 自托管多智能体渗透测试平台",
+      "category": "安全与隐私",
+      "features": "用规划代理和执行代理测试授权目标，并把发现绑定到请求与响应证据。",
+      "overview": "ARTEX 是自托管的多智能体渗透测试平台。规划器拆解目标，执行代理调用工具，资产图与探索图分别记录目标信息和测试过程；发现可关联 HTTP 请求、响应与复测证据，并通过范围规则、审批和预算控制自动化动作。",
+      "deployment": "可按官方 README 以 Docker Compose 部署 PostgreSQL、面板和执行器，构建工作镜像后在本地面板完成首次设置；也提供安装脚本、预构建镜像与二进制方式，并需配置模型提供方。",
+      "reason": "适合获得明确授权的安全团队在自有测试环境中持续整理资产与验证发现，例如针对 Web 应用记录每条发现对应的请求和复测过程。",
+      "caution": "只能在明确许可范围内使用；模型和测试工具可能产生费用与负载。首次 Docker 部署须构建 worker 与 egress proxy 镜像，Windows/macOS Docker Desktop 还需额外隔离配置；发现仍应人工复核。",
+      "isNew": true,
+      "repo": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "rank": 4,
+      "stars": 1090,
+      "language": "Go",
+      "contentSources": [
+        {
+          "url": "https://github.com/BaaRai/ARTEX/blob/main/README.md",
+          "sha": "24d499c575526e23939e5c47afabca907a2bebb1"
+        }
+      ],
+      "contentCheckedAt": "2026-12-13T10:04:04+08:00"
+    },
+    {
+      "title": "Path of Building 2 社区版配装规划器",
+      "category": "游戏工具",
+      "features": "离线规划《流放之路 2》角色技能、天赋与装备，并估算攻防数据。",
+      "overview": "Path of Building 2 Community 是《流放之路 2》的离线角色构筑规划工具，可计算技能伤害、生命、法力与护盾等数据，规划天赋树、技能和装备，并显示数值推导明细。玩家可导入角色或物品，比较调整前后的构筑效果并分享配置。",
+      "deployment": "从官方 Releases 页面下载安装向导或便携 ZIP，在本机打开后导入现有角色，或从天赋、技能与装备页面新建构筑；无需部署服务。",
+      "reason": "适合希望在游戏外比较配装的玩家，例如调整一件装备或天赋点后，查看预估伤害与防御变化，再决定是否在游戏中投入资源。",
+      "caution": "计算结果是规划估算，依赖工具对当前游戏版本和词缀的支持；README 说明未支持的修饰词会标红。部分装备与技能可能随游戏更新变化，实际效果仍需在游戏内确认。",
+      "isNew": true,
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "rank": 5,
+      "stars": 108,
+      "language": "Lua",
+      "contentSources": [
+        {
+          "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/dev/README.md",
+          "sha": "8e4cc222fd2d3bda512d8b53c247f3ac87eb168c"
+        }
+      ],
+      "contentCheckedAt": "2026-12-13T10:04:04+08:00"
+    },
+    {
+      "title": "Cloudflare 编码智能体安全审计技能",
+      "category": "安全与隐私",
+      "features": "让编码智能体审计代码库、复查变更，并对发现的问题进行独立核验。",
+      "overview": "security-audit 是 Cloudflare 发布的编码智能体技能。它可对整个仓库做分单元代码审计，建立基线后在 CI 中复查后续差异，还提供隔离的六阶段验证流程；报告包含攻击路径、影响、修复建议与独立复核结果。",
+      "deployment": "将仓库中的技能目录完整复制到支持技能和子代理的编码工具，按 README 在目标仓库提出安全审计、分支变更复查或威胁模型请求；部分模式还需 Node.js、git 和只读代理命令。",
+      "reason": "适合希望把代码审计纳入开发流程的团队，例如先建立仓库安全基线，再检查每次合并请求是否引入新的风险。",
+      "caution": "默认审计只阅读代码，发现是待确认线索而非已证实漏洞；六阶段运行目标代码时必须有严格的操作系统沙箱，否则保持“待验证”。耗时、模型费用及结果覆盖率随仓库和运行方式变化。",
+      "contentCheckedAt": "2026-12-12T10:03:59+08:00",
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "rank": 6,
+      "stars": 1416,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/cloudflare/security-audit-skill/blob/main/README.md",
+          "sha": "fb9ea87ae968976196ec24a0a4ac06a9f2eb2c2d"
+        }
+      ]
+    },
+    {
+      "title": "World Monitor 全球资讯监测面板",
+      "category": "资讯与监测",
+      "features": "聚合新闻与地缘、市场及基础设施信号，提供多端态势看板。",
+      "overview": "World Monitor 将全球新闻、地缘事件、市场和基础设施相关数据汇集到地图与仪表盘中，并提供 AI 摘要和跨数据流关联视图。项目包含多个主题网站、桌面应用、终端看板、CLI 与 SDK，便于用户从不同入口查看公开信号。",
+      "deployment": "可直接访问官方 Web 应用，或下载 Windows、macOS、Linux 桌面版；终端用户可用 npm 包。自托管完整服务需按 README 的 Docker 指南配置，开发环境要求 Node.js 24。",
+      "reason": "适合需要集中浏览公开资讯的研究人员和分析人员，例如同时查看某地区新闻、基础设施变化与市场事件，再到原始来源核实线索。",
+      "caution": "聚合及 AI 摘要不能替代原始消息核验；部分数据源和功能需要额外凭据。桌面、Web 与终端入口的能力并非完全一致，自托管还需维护数据源及服务。",
+      "contentCheckedAt": "2026-12-11T09:59:18+08:00",
+      "repo": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "rank": 7,
+      "stars": 607,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/koala73/worldmonitor/blob/main/README.md",
+          "sha": "31f6b899f0e05caaeea2d0d59db8290291a64b51"
+        }
+      ]
+    },
+    {
+      "title": "OpenBot 可自托管 AI 同事工作空间",
+      "category": "AI 与智能体",
+      "features": "在桌面与团队工作空间运行 AI 代理，并连接模型、工具和既有智能体。",
+      "overview": "OpenBot 是模块化的 AI 同事工作空间，提供桌面应用、自托管服务和团队部署入口。它通过 CopilotKit 与 AG-UI 连接代理、模型、工具及聊天界面，支持浏览器与其他工具操作、交互式结果和发送前审批，并提供个人与团队使用方式。",
+      "deployment": "个人可下载官方桌面安装包；从源码运行需要 Docker、Bun 1.4+、模型密钥及 CopilotKit 账户。团队可按 README 使用 Kubernetes 部署，并配置身份验证、权限与模型服务。",
+      "reason": "适合希望把已有 AI 代理放到统一工作空间的个人或团队，例如让同事在聊天界面调用代理处理任务，并在发送外部操作前进行确认。",
+      "caution": "应用模板采用 MIT 许可，但 CopilotKit Intelligence 单独授权：本地个人使用需免费许可，生产 Kubernetes 部署需生产许可。连接云模型仍会向其服务发送请求；本地示例单用户模式不能直接开放给团队。",
+      "isNew": true,
+      "repo": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "rank": 8,
+      "stars": 229,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/CopilotKit/OpenBot/blob/main/README.md",
+          "sha": "74f08c649b4b2023f010d906c2b8d910c7310316"
+        }
+      ],
+      "contentCheckedAt": "2026-12-13T10:04:04+08:00"
+    },
+    {
+      "title": "Hermes Agent 可扩展个人智能体",
+      "category": "AI 与智能体",
+      "features": "提供跨消息平台的智能体、会话记忆、技能学习和计划任务。",
+      "overview": "Hermes Agent 是可自托管的通用智能体，提供终端界面和消息网关，可从 Telegram、Discord 等渠道接收任务。它支持多模型提供方、会话检索、持久记忆、技能创建与更新、定时任务和子代理协作，并可选择本地或远程执行环境。",
+      "deployment": "按官方 README 在 Linux、macOS、WSL2 或 Windows 安装后，配置 Nous Portal 或其他模型提供方，再用 CLI 开始对话；连接消息平台和远程执行环境需分别按文档设置。",
+      "reason": "适合需要长期运行、可从聊天软件访问的个人或团队助手，例如让部署在服务器上的智能体定期整理报告，并从手机查看后续结果。",
+      "caution": "模型、消息渠道及远程执行后端需自行配置和授权，费用与安全边界取决于选用服务。README 对自学习等能力的效果属于项目描述，实际表现应在自己的任务中验证。",
+      "contentCheckedAt": "2026-12-11T09:59:18+08:00",
+      "isNew": true,
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "rank": 9,
+      "stars": 342,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+          "sha": "0bb5282dcf5b0daa162a5d843782eb39e5da0499"
+        }
+      ]
+    },
+    {
+      "title": "Ponytail 编码智能体简化与审查技能",
+      "category": "开发工具",
+      "features": "引导编码智能体先读代码再选最小改动，并提供差异审查和仓库审计命令。",
+      "overview": "Ponytail 是面向多种编码智能体的提示词与技能套件，要求先理解代码路径，再优先复用现有能力或实现最小改动。它提供差异审查、全仓审计和技术债记录，并新增从任务创建 PR、循环审查与修复的工作流。",
+      "deployment": "按 README 为 Claude Code、Codex 等工具安装插件，或使用适配器加载指令；在支持的宿主中调用 /ponytail、/ponytail-review 或 /ponytail-task-to-pr，具体命令依宿主而异。",
+      "reason": "适合希望约束智能体改动范围的开发者，例如让它在实现功能前检查仓库已有代码，并在提交前审查高风险逻辑。",
+      "caution": "技能不能保证改动正确或安全，仍需核验测试与风险；命令支持范围取决于客户端。任务到 PR 工作流会创建分支并可能进行多轮审查，但不会自动合并，最终合并由使用者决定。",
+      "contentCheckedAt": "2026-12-13T10:04:04+08:00",
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "rank": 10,
+      "stars": 1109,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/DietrichGebert/ponytail/blob/main/README.md",
+          "sha": "223ece7496d245549575c123924352df43cd3227"
+        }
+      ]
+    }
+  ]
+}
