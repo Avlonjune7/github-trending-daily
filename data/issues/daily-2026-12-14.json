@@ -1,0 +1,226 @@
+{
+  "id": "daily-2026-12-14",
+  "period": "daily",
+  "date": "2026-12-14",
+  "collectedAt": "2026-12-14T10:05:11+08:00",
+  "title": "GitHub 热榜日报 · 官方前十",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "note": "北京时间 2026-12-14 10:05 读取 GitHub 官方 Trending 日榜，页面显示 12 个条目，仅收录原始顺序前 10 名；stars 为页面当时显示的 stars today，并非北京时间自然日结算。跨日期重复上榜正常保留。未取得符合本期日期与数值约束的同期历史快照，省略 metrics，增长率保持缺失，不以当前总 Star 估算。HentaiPark 主要用于媒体内容聚合，既有分类不匹配，新增可复用的「媒体与娱乐」分类；该项目仅限成年人在当地法律允许范围内使用。项目介绍依据官方 README，首次收录和 README 更新的项目已核验，未逐项安装实测。",
+  "projects": [
+    {
+      "title": "Context Mode 智能体上下文管理插件",
+      "category": "开发工具",
+      "features": "将工具输出保存在本地索引，只把所需片段送入编码智能体上下文。",
+      "overview": "Context Mode 是供多种编码智能体使用的本地插件。它把文件、命令和网页结果保存在按项目划分的 SQLite 索引中，智能体通过搜索或代码模式提取需要的片段，减少原始工具输出占用上下文窗口；另有独立的托管 Gateway 产品。",
+      "deployment": "按 README 选择所用编码智能体的安装步骤；Codex 路径需安装插件并一次性设置钩子。插件要求 Node 24.15.0 及以上，Windows 还需 Git for Windows。",
+      "reason": "适合经常处理大段日志、代码搜索或网页资料的编码工作流，例如先索引完整输出，再只把与故障相关的行交给智能体分析。",
+      "caution": "插件的本地索引仍需管理磁盘与敏感数据；其执行功能在宿主机以当前用户权限运行，并非隔离系统沙箱。README 所列性能数字来自项目基准，托管 Gateway 是另一个需要订阅的服务。",
+      "contentCheckedAt": "2026-12-14T10:05:54+08:00",
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "rank": 1,
+      "stars": 1059,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/mksglu/context-mode/blob/main/README.md",
+          "sha": "25a066355766d7088651b266f1a96cc5d5006ad5"
+        }
+      ]
+    },
+    {
+      "title": "Ponytail 编码智能体简化与审查技能",
+      "category": "开发工具",
+      "features": "引导编码智能体先读代码再选最小改动，并提供差异审查和仓库审计命令。",
+      "overview": "Ponytail 是面向多种编码智能体的提示词与技能套件，要求先理解代码路径，再优先复用现有能力或实现最小改动。它提供差异审查、全仓审计和技术债记录，并新增从任务创建 PR、循环审查与修复的工作流。",
+      "deployment": "按 README 为 Claude Code、Codex 等工具安装插件，或使用适配器加载指令；在支持的宿主中调用 /ponytail、/ponytail-review 或 /ponytail-task-to-pr，具体命令依宿主而异。",
+      "reason": "适合希望约束智能体改动范围的开发者，例如让它在实现功能前检查仓库已有代码，并在提交前审查高风险逻辑。",
+      "caution": "技能不能保证改动正确或安全，仍需核验测试与风险；命令支持范围取决于客户端。任务到 PR 工作流会创建分支并可能进行多轮审查，但不会自动合并，最终合并由使用者决定。",
+      "contentCheckedAt": "2026-12-14T10:05:54+08:00",
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "rank": 2,
+      "stars": 1316,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/DietrichGebert/ponytail/blob/main/README.md",
+          "sha": "98890af2ef3d2bc9e960219dd826afaee3aaaddb"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare 编码智能体安全审计技能",
+      "category": "安全与隐私",
+      "features": "让编码智能体审计代码库、复查变更，并对发现的问题进行独立核验。",
+      "overview": "security-audit 是 Cloudflare 发布的编码智能体技能。它可对整个仓库做分单元代码审计，建立基线后在 CI 中复查后续差异，还提供隔离的六阶段验证流程；报告包含攻击路径、影响、修复建议与独立复核结果。",
+      "deployment": "将仓库中的技能目录完整复制到支持技能和子代理的编码工具，按 README 在目标仓库提出安全审计、分支变更复查或威胁模型请求；部分模式还需 Node.js、git 和只读代理命令。",
+      "reason": "适合希望把代码审计纳入开发流程的团队，例如先建立仓库安全基线，再检查每次合并请求是否引入新的风险。",
+      "caution": "默认审计只阅读代码，发现是待确认线索而非已证实漏洞；六阶段运行目标代码时必须有严格的操作系统沙箱，否则保持“待验证”。耗时、模型费用及结果覆盖率随仓库和运行方式变化。",
+      "contentCheckedAt": "2026-12-12T10:03:59+08:00",
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "rank": 3,
+      "stars": 820,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/cloudflare/security-audit-skill/blob/main/README.md",
+          "sha": "fb9ea87ae968976196ec24a0a4ac06a9f2eb2c2d"
+        }
+      ]
+    },
+    {
+      "title": "HentaiPark 成人媒体聚合客户端",
+      "category": "媒体与娱乐",
+      "features": "跨站检索、阅读和收藏成人媒体内容，并管理观看进度。",
+      "overview": "HentaiPark 是面向成年人的第三方内容聚合客户端，提供跨站搜索、阅读、播放、收藏与追更等功能。它整合多种媒体类型，支持离线下载、备份和隐私设置；内容由外部站点提供，项目本身不托管原站资源。",
+      "deployment": "从官方 Releases 下载客户端，Android 7.0 及以上手机版是当前推荐入口。安装后可在发现页浏览或搜索，按需设置站点登录与网络连接；其他平台的支持和安装方式以 README 为准。",
+      "reason": "适合当地法律允许且已成年的用户集中管理跨站媒体收藏和阅读进度，例如在多个站点搜索作品后统一记录继续阅读的位置。",
+      "caution": "仅限成年人依法使用，内容和访问权限由第三方站点决定。作者称平板及其他客户端仍在验证，macOS 暂无发布包，各端不自动同步；含 Cookie 的备份应加密，图片反搜会上传所选图片。",
+      "isNew": true,
+      "repo": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "rank": 4,
+      "stars": 1646,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/twobirdsfly/Hentai-Park/blob/main/README.md",
+          "sha": "1bfe9e72d8221c763c57434d028f6be57ec06a08"
+        }
+      ],
+      "contentCheckedAt": "2026-12-14T10:05:54+08:00"
+    },
+    {
+      "title": "World Monitor 全球资讯监测面板",
+      "category": "资讯与监测",
+      "features": "聚合新闻与地缘、市场及基础设施信号，提供多端态势看板。",
+      "overview": "World Monitor 将全球新闻、地缘事件、市场和基础设施相关数据汇集到地图与仪表盘中，并提供 AI 摘要和跨数据流关联视图。项目包含多个主题网站、桌面应用、终端看板、CLI 与 SDK，便于用户从不同入口查看公开信号。",
+      "deployment": "可直接访问官方 Web 应用，或下载 Windows、macOS、Linux 桌面版；终端用户可用 npm 包。自托管完整服务需按 README 的 Docker 指南配置，开发环境要求 Node.js 24。",
+      "reason": "适合需要集中浏览公开资讯的研究人员和分析人员，例如同时查看某地区新闻、基础设施变化与市场事件，再到原始来源核实线索。",
+      "caution": "聚合及 AI 摘要不能替代原始消息核验；部分数据源和功能需要额外凭据。桌面、Web 与终端入口的能力并非完全一致，自托管还需维护数据源及服务。",
+      "contentCheckedAt": "2026-12-11T09:59:18+08:00",
+      "repo": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "rank": 5,
+      "stars": 604,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/koala73/worldmonitor/blob/main/README.md",
+          "sha": "31f6b899f0e05caaeea2d0d59db8290291a64b51"
+        }
+      ]
+    },
+    {
+      "title": "Shannon Web 应用自主渗透测试代理",
+      "category": "安全与隐私",
+      "features": "结合源码分析与实际攻击验证，为 Web 应用和 API 生成漏洞证据。",
+      "overview": "Shannon 是可在本地运行的开源 AI 渗透测试代理。它分析目标应用源码，定位潜在攻击路径，再通过浏览器和命令行工具对运行中的 Web 应用及 API 执行验证；最终报告收录能复现的漏洞证据，也可接入开发和 CI 流程。",
+      "deployment": "按官方 README 准备 Docker、Node.js 22 以上和模型服务凭据，使用交互式安装流程配置后，指向自有或已授权应用的测试地址及源码目录启动扫描。",
+      "reason": "适合拥有源码的开发或安全团队在隔离测试环境中检查上线前风险，例如对内部 Web 应用验证权限或输入处理缺陷，再由人工复核报告。",
+      "caution": "工具会主动执行攻击动作，可能修改目标状态；只可用于自有或明确书面授权的非生产环境。扫描需要模型费用与时间，模型提供方的安全限制可能中断任务，报告仍需人工复核。",
+      "isNew": true,
+      "repo": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "rank": 6,
+      "stars": 83,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/KeygraphHQ/shannon/blob/main/README.md",
+          "sha": "3dae7f76b2dcf4d06b20f471b6463536d71873e0"
+        }
+      ],
+      "contentCheckedAt": "2026-12-14T10:05:54+08:00"
+    },
+    {
+      "title": "llmfit 本地模型硬件适配评估工具",
+      "category": "开发工具",
+      "features": "检测 CPU、内存与显卡，推荐当前设备适合运行的开源大模型。",
+      "overview": "llmfit 是 Rust 编写的本地模型选型工具，读取 CPU、系统内存、GPU 与显存配置，结合量化格式、上下文长度和预估速度给模型排序。它提供终端界面、命令行、Web/API，并支持多 GPU 与集群规划，帮助在部署前筛选候选模型。",
+      "deployment": "可按官方 README 在 Windows、macOS 或 Linux 安装预编译版本，也可用包管理器或源码安装。运行终端界面查看硬件画像和模型推荐，脚本可调用命令行或本地 API。",
+      "reason": "适合想在现有电脑或 GPU 集群部署模型的开发者，例如先比较不同量化模型的内存占用与预期吞吐，再决定下载和测试哪一个。",
+      "caution": "适配度与速度是估算，实际表现取决于模型、量化、运行时和设备配置；可运行模型仍应在目标硬件上实测。基准分享需要下载并运行模型，集群模式需额外环境。",
+      "isNew": true,
+      "repo": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "rank": 7,
+      "stars": 202,
+      "language": "Rust",
+      "contentSources": [
+        {
+          "url": "https://github.com/AlexsJones/llmfit/blob/main/README.md",
+          "sha": "2b25e52cffb1b199fbd7b51027024016e3f9f9e1"
+        }
+      ],
+      "contentCheckedAt": "2026-12-14T10:05:54+08:00"
+    },
+    {
+      "title": "Hermes Agent 可扩展个人智能体",
+      "category": "AI 与智能体",
+      "features": "提供跨消息平台的智能体、会话记忆、技能学习和计划任务。",
+      "overview": "Hermes Agent 是可自托管的通用智能体，提供终端界面和消息网关，可从 Telegram、Discord 等渠道接收任务。它支持多模型提供方、会话检索、持久记忆、技能创建与更新、定时任务和子代理协作，并可选择本地或远程执行环境。",
+      "deployment": "按官方 README 在 Linux、macOS、WSL2 或 Windows 安装后，配置 Nous Portal 或其他模型提供方，再用 CLI 开始对话；连接消息平台和远程执行环境需分别按文档设置。",
+      "reason": "适合需要长期运行、可从聊天软件访问的个人或团队助手，例如让部署在服务器上的智能体定期整理报告，并从手机查看后续结果。",
+      "caution": "模型、消息渠道及远程执行后端需自行配置和授权，费用与安全边界取决于选用服务。README 对自学习等能力的效果属于项目描述，实际表现应在自己的任务中验证。",
+      "contentCheckedAt": "2026-12-11T09:59:18+08:00",
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "rank": 8,
+      "stars": 576,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+          "sha": "0bb5282dcf5b0daa162a5d843782eb39e5da0499"
+        }
+      ]
+    },
+    {
+      "title": "Kronos 金融 K 线序列预测模型",
+      "category": "金融工具",
+      "features": "将金融 K 线序列编码后预测未来走势，支持微调与回测研究。",
+      "overview": "Kronos 是面向金融市场 K 线序列的开源基础模型系列。它先将价格与成交量等连续数据离散化，再用自回归模型学习序列模式，可进行时间序列预测；仓库提供预训练权重、预测示例，以及基于 Qlib 的微调和回测流程。",
+      "deployment": "按官方 README 准备 Python 3.10 及以上和依赖，从 Hugging Face 加载分词器与模型，通过 KronosPredictor 输入历史行情生成预测；微调示例还需准备 Qlib 数据和算力。",
+      "reason": "适合研究金融时间序列建模的开发者，例如对自有历史行情数据试验预测模型，并将输出接入独立回测流程评估。",
+      "caution": "仓库明确说明示例预测是原始信号，示范回测并非生产级交易系统；真实策略还需考虑风险因子、交易成本、滑点和市场冲击。模型结果不能视作投资建议或收益保证。",
+      "isNew": true,
+      "repo": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "rank": 9,
+      "stars": 67,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/shiyu-coder/Kronos/blob/master/README.md",
+          "sha": "faffa1578cf0172f6b88f5db8a9b1205668ffef1"
+        }
+      ],
+      "contentCheckedAt": "2026-12-14T10:05:54+08:00"
+    },
+    {
+      "title": "PraisonAI 本地智能体框架与工具集",
+      "category": "AI 与智能体",
+      "features": "用 Python 构建智能体、团队与工作流，并可连接本地模型离线运行。",
+      "overview": "PraisonAI 提供 Python 智能体框架及配套机器人、终端编码工具和桌面入口，支持工具、记忆、工作流及多智能体编排。开发者可以选择云端模型，也可通过 Ollama 在自己的电脑运行本地模型。",
+      "deployment": "按 README 安装 praisonai 或轻量核心 praisonaiagents，再配置所选模型提供方并创建 Agent；离线方式先安装 Ollama、下载模型，再指定本地模型运行。桌面版可从仓库发布页获取。",
+      "reason": "适合开发需要私有部署或多代理协作的 AI 应用，例如在本机用模型和工具搭建能执行重复任务的助手。",
+      "caution": "完全离线运行需要提前安装依赖并下载模型，本机性能决定可用模型与速度。使用云端提供方仍需密钥和相应费用；README 中的企业私有 AI 交接能力标为早期访问。",
+      "contentCheckedAt": "2026-12-12T10:03:59+08:00",
+      "isNew": true,
+      "repo": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "rank": 10,
+      "stars": 31,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/MervinPraison/PraisonAI/blob/main/README.md",
+          "sha": "e2f36fdc15944d683c52f3e1951a618c207abf3d"
+        }
+      ]
+    }
+  ]
+}
