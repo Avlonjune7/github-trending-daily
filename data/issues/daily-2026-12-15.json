@@ -1,0 +1,226 @@
+{
+  "id": "daily-2026-12-15",
+  "period": "daily",
+  "date": "2026-12-15",
+  "collectedAt": "2026-12-15T10:01:40+08:00",
+  "title": "GitHub 热榜日报 · 官方前十",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "note": "北京时间 2026-12-15 10:01 读取 GitHub 官方 Trending 日榜，页面显示 13 个条目，仅收录原始顺序前 10 名；stars 为页面当时显示的 stars today，并非北京时间自然日结算。跨日期重复上榜正常保留。未取得符合本期日期与数值约束的同期历史快照，省略 metrics，增长率保持缺失，不以当前总 Star 估算。LibreDesk 主要处理客户服务流程，既有分类不匹配，新增可复用的「客户服务」分类。openai/skills 的官方 README 已标记仓库弃用，在介绍中如实说明。项目介绍依据官方 README；首次收录和 README 更新的项目已核验，未逐项安装实测。",
+  "projects": [
+    {
+      "title": "HyperFrames AI 视频编辑与渲染框架",
+      "category": "媒体与娱乐",
+      "features": "通过 HTML 与智能体技能制作可逐帧编辑的视频，并渲染为 MP4。",
+      "overview": "HyperFrames 是 HeyGen 开源的视频创作框架及编辑工具。它把 HTML、CSS、JavaScript、媒体素材和动画组成可编辑项目，并以确定性方式渲染 MP4；可在桌面、浏览器或命令行使用，也提供供编码智能体调用的技能。",
+      "deployment": "可在官方网页试用或下载桌面应用；开发者按 README 准备 Node.js 22.19 以上，通过 CLI 或为 Claude Code、Codex 等安装技能，在现有项目中创建视频并渲染。",
+      "reason": "适合想用代码或智能体制作可反复修改的视频的创作者与开发者，例如生成产品介绍片后，只调整字幕、切换节奏或片段而保留其他画面。",
+      "caution": "素材版权和导出效果需自行核对；README 的性能或制作示例不代表所有设备表现。开发完整仓库需 Git LFS 获取较大的视频基线文件，托管服务与本地框架的使用条件可能不同。",
+      "isNew": true,
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "rank": 1,
+      "stars": 1514,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
+          "sha": "bbc3fff86abd69c2cde7e4256b9e8a8eb141a609"
+        }
+      ],
+      "contentCheckedAt": "2026-12-15T10:02:21+08:00"
+    },
+    {
+      "title": "Context Mode 智能体上下文管理插件",
+      "category": "开发工具",
+      "features": "将工具输出保存在本地索引，只把所需片段送入编码智能体上下文。",
+      "overview": "Context Mode 是供多种编码智能体使用的本地插件。它把文件、命令和网页结果保存在按项目划分的 SQLite 索引中，智能体通过搜索或代码模式提取需要的片段，减少原始工具输出占用上下文窗口；另有独立的托管 Gateway 产品。",
+      "deployment": "按 README 选择所用编码智能体的安装步骤；Codex 路径需安装插件并一次性设置钩子。插件要求 Node 24.15.0 及以上，Windows 还需 Git for Windows。",
+      "reason": "适合经常处理大段日志、代码搜索或网页资料的编码工作流，例如先索引完整输出，再只把与故障相关的行交给智能体分析。",
+      "caution": "插件的本地索引仍需管理磁盘与敏感数据；其执行功能在宿主机以当前用户权限运行，并非隔离系统沙箱。README 所列性能数字来自项目基准，托管 Gateway 是另一个需要订阅的服务。",
+      "contentCheckedAt": "2026-12-15T10:02:21+08:00",
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "rank": 2,
+      "stars": 1527,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/mksglu/context-mode/blob/main/README.md",
+          "sha": "69f14950ddc581bd295a187664a99be819538d44"
+        }
+      ]
+    },
+    {
+      "title": "LibreDesk 自托管客户支持平台",
+      "category": "客户服务",
+      "features": "将邮件、在线聊天与 WhatsApp 会话汇入共享收件箱，管理客服流程。",
+      "overview": "LibreDesk 是开源、可自托管的客户支持软件。它把邮件、网站在线聊天和 WhatsApp 集中到共享收件箱，支持团队分配、标签、自动化、知识库、SLA 与统计；还提供基于知识库的 AI 应答和客服回复辅助。",
+      "deployment": "可按 README 选择 Railway、Docker Compose 或单个二进制部署；Docker 方案需配置服务和 PostgreSQL、Redis，设置初始管理员密码后在网页端接入会话渠道。",
+      "reason": "适合需要统一处理多渠道客户咨询的小团队，例如把网站聊天和邮件汇入一个队列，再按规则分派给客服并跟踪响应时间。",
+      "caution": "WhatsApp 接入依赖 Meta Cloud API 与相应授权，AI 功能需配置模型或服务。自托管要维护数据库、Redis、备份和访问控制；外部渠道的费用与限制应分别核对。",
+      "isNew": true,
+      "repo": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "rank": 3,
+      "stars": 768,
+      "language": "Go",
+      "contentSources": [
+        {
+          "url": "https://github.com/abhinavxd/libredesk/blob/main/README.md",
+          "sha": "62141b5bf6ab80d58eba9a952d1099036d0b6066"
+        }
+      ],
+      "contentCheckedAt": "2026-12-15T10:02:21+08:00"
+    },
+    {
+      "title": "Horizon Rust 版 Minecraft 客户端",
+      "category": "游戏工具",
+      "features": "以 Rust 重新实现 Minecraft Java 版客户端与服务器，支持现有世界和多人联机。",
+      "overview": "Horizon 是用 Rust 从头实现的 Minecraft Java 版客户端和专用服务器。官方 README 称其支持生存、创造、多人游戏、现有存档与服务器，并提供自己的模组系统、控制器和图形功能；目标是在保留熟悉玩法的同时提供另一种运行环境。",
+      "deployment": "从项目官网或仓库 Releases 下载 Windows、macOS 或 Linux 启动器；需先拥有 Minecraft Java Edition，安装并启动相应版本一次，再按官方安装指南运行 Horizon。",
+      "reason": "适合已有 Minecraft Java 版的玩家尝试替代客户端，或让多人游戏服务器管理员评估 Rust 实现及其专用服务端。",
+      "caution": "项目不包含 Minecraft 游戏文件，必须持有正版并按文档准备指定版本。性能数字来自项目自有基准，兼容性、模组与存档应先在副本上验证；下载只使用其列出的官方来源。",
+      "isNew": true,
+      "repo": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "rank": 4,
+      "stars": 85,
+      "language": "Rust",
+      "contentSources": [
+        {
+          "url": "https://github.com/horizon-rust/horizon/blob/main/README.md",
+          "sha": "54b9be4fb15c25cf19dfa7eb88bb84805728c40a"
+        }
+      ],
+      "contentCheckedAt": "2026-12-15T10:02:21+08:00"
+    },
+    {
+      "title": "OpenAI Agent Skills 示例与目录",
+      "category": "开发工具",
+      "features": "收录供 Codex 使用的技能目录与安装示例，仓库现已标记弃用。",
+      "overview": "openai/skills 是 OpenAI 发布的 Agent Skills 目录，展示如何把指令、脚本和资源打包为可发现的技能，包含系统、精选与实验性目录。README 已明确标记仓库弃用，并将当前 Codex 技能与插件示例指向 openai/plugins。",
+      "deployment": "可阅读仓库中的历史技能和说明；若需安装精选或实验技能，README 记载通过 Codex 的 skill-installer 选择目录。创建或维护新技能时，应优先参考 README 指向的最新插件构建文档。",
+      "reason": "适合研究 Codex 技能的文件结构和既有示例，例如对照历史目录理解技能如何携带指令与资源，再查阅当前插件规范。",
+      "caution": "这是已弃用仓库，示例和安装说明可能滞后；不应把它当作最新插件规范。各技能的许可证需分别查看其目录，安装前还应检查脚本和所需权限。",
+      "isNew": true,
+      "repo": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "rank": 5,
+      "stars": 95,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/openai/skills/blob/main/README.md",
+          "sha": "c205d307226b98189c28cbcce6ff792cbb7b2d05"
+        }
+      ],
+      "contentCheckedAt": "2026-12-15T10:02:21+08:00"
+    },
+    {
+      "title": "Free Claude Code 模型代理服务",
+      "category": "开发工具",
+      "features": "为多种编码智能体代理模型服务，支持提供方切换、重试和回退。",
+      "overview": "Free Claude Code 是独立的开源模型代理项目，可把 Claude Code、Codex 等编码工具连接到多种云端或本地模型提供方。它提供管理界面、多个 API 协议入口，并支持重试、限流、并发控制和提供方回退，便于统一配置编码客户端。",
+      "deployment": "按官方安装指南选择操作系统安装，启动本地服务后在管理界面配置至少一个模型提供方和凭据，再通过相应的 fcc 启动命令连接编码工具；本地代理也可由 API 客户端调用。",
+      "reason": "适合需要在多个编码工具间共用模型提供方配置的开发者，例如在一处调整模型选择，并为提供方故障设置回退。",
+      "caution": "项目与 Anthropic 无关联；免费额度和速率由各提供方决定，可能变化。回退请求可能消耗多个提供方的额度，代理凭据与本地访问权限也应妥善管理。",
+      "contentCheckedAt": "2026-12-15T10:02:21+08:00",
+      "isNew": true,
+      "repo": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "rank": 6,
+      "stars": 496,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/Alishahryar1/free-claude-code/blob/main/README.md",
+          "sha": "a5c69dc46a4a9bb5891c741ad4e7db64405859a1"
+        }
+      ]
+    },
+    {
+      "title": "HentaiPark 成人媒体聚合客户端",
+      "category": "媒体与娱乐",
+      "features": "跨站检索、阅读和收藏成人媒体内容，并管理观看进度。",
+      "overview": "HentaiPark 是面向成年人的第三方内容聚合客户端，提供跨站搜索、阅读、播放、收藏与追更等功能。它整合多种媒体类型，支持离线下载、备份和隐私设置；内容由外部站点提供，项目本身不托管原站资源。",
+      "deployment": "从官方 Releases 下载客户端，Android 7.0 及以上手机版是当前推荐入口。安装后可在发现页浏览或搜索，按需设置站点登录与网络连接；其他平台的支持和安装方式以 README 为准。",
+      "reason": "适合当地法律允许且已成年的用户集中管理跨站媒体收藏和阅读进度，例如在多个站点搜索作品后统一记录继续阅读的位置。",
+      "caution": "仅限成年人依法使用，内容和访问权限由第三方站点决定。作者称平板及其他客户端仍在验证，macOS 暂无发布包，各端不自动同步；含 Cookie 的备份应加密，图片反搜会上传所选图片。",
+      "contentCheckedAt": "2026-12-14T10:05:54+08:00",
+      "repo": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "rank": 7,
+      "stars": 3377,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/twobirdsfly/Hentai-Park/blob/main/README.md",
+          "sha": "1bfe9e72d8221c763c57434d028f6be57ec06a08"
+        }
+      ]
+    },
+    {
+      "title": "llmfit 本地模型硬件适配评估工具",
+      "category": "开发工具",
+      "features": "检测 CPU、内存与显卡，推荐当前设备适合运行的开源大模型。",
+      "overview": "llmfit 是 Rust 编写的本地模型选型工具，读取 CPU、内存、GPU 和显存配置，结合量化格式与上下文长度估计模型适配度和速度。它提供终端、Web 和 API 入口；集群模式可对多个模型与副本规划 GPU 放置，帮助在部署前筛选候选方案。",
+      "deployment": "可按官方 README 在 Windows、macOS 或 Linux 安装预编译版本，也可用包管理器或源码安装。运行终端界面查看硬件画像和模型推荐，脚本可调用命令行或本地 API。",
+      "reason": "适合想在现有电脑或 GPU 集群部署模型的开发者，例如先比较不同量化模型的内存占用与预期吞吐，再决定下载和测试哪一个。",
+      "caution": "适配度与速度是估算，实际表现取决于模型、量化、运行时和设备配置；可运行模型仍应在目标硬件上实测。基准分享需要下载并运行模型，集群模式需额外环境。",
+      "contentCheckedAt": "2026-12-15T10:02:21+08:00",
+      "repo": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "rank": 8,
+      "stars": 547,
+      "language": "Rust",
+      "contentSources": [
+        {
+          "url": "https://github.com/AlexsJones/llmfit/blob/main/README.md",
+          "sha": "53480c90b5f18c9cb8765ede53764894ae8864a5"
+        }
+      ]
+    },
+    {
+      "title": "Shannon Web 应用自主渗透测试代理",
+      "category": "安全与隐私",
+      "features": "结合源码分析与实际攻击验证，为 Web 应用和 API 生成漏洞证据。",
+      "overview": "Shannon 是可在本地运行的开源 AI 渗透测试代理。它分析目标应用源码，定位潜在攻击路径，再通过浏览器和命令行工具对运行中的 Web 应用及 API 执行验证；最终报告收录能复现的漏洞证据，也可接入开发和 CI 流程。",
+      "deployment": "按官方 README 准备 Docker、Node.js 22 以上和模型服务凭据，使用交互式安装流程配置后，指向自有或已授权应用的测试地址及源码目录启动扫描。",
+      "reason": "适合拥有源码的开发或安全团队在隔离测试环境中检查上线前风险，例如对内部 Web 应用验证权限或输入处理缺陷，再由人工复核报告。",
+      "caution": "工具会主动执行攻击动作，可能修改目标状态；只可用于自有或明确书面授权的非生产环境。扫描需要模型费用与时间，模型提供方的安全限制可能中断任务，报告仍需人工复核。",
+      "contentCheckedAt": "2026-12-14T10:05:54+08:00",
+      "repo": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "rank": 9,
+      "stars": 673,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/KeygraphHQ/shannon/blob/main/README.md",
+          "sha": "3dae7f76b2dcf4d06b20f471b6463536d71873e0"
+        }
+      ]
+    },
+    {
+      "title": "Hermes Agent 可扩展个人智能体",
+      "category": "AI 与智能体",
+      "features": "提供跨消息平台的智能体、会话记忆、技能学习和计划任务。",
+      "overview": "Hermes Agent 是可自托管的通用智能体，提供终端界面和消息网关，可从 Telegram、Discord 等渠道接收任务。它支持多模型提供方、会话检索、持久记忆、技能创建与更新、定时任务和子代理协作，并可选择本地或远程执行环境。",
+      "deployment": "按官方 README 在 Linux、macOS、WSL2 或 Windows 安装后，配置 Nous Portal 或其他模型提供方，再用 CLI 开始对话；连接消息平台和远程执行环境需分别按文档设置。",
+      "reason": "适合需要长期运行、可从聊天软件访问的个人或团队助手，例如让部署在服务器上的智能体定期整理报告，并从手机查看后续结果。",
+      "caution": "模型、消息渠道及远程执行后端需自行配置和授权，费用与安全边界取决于选用服务。README 对自学习等能力的效果属于项目描述，实际表现应在自己的任务中验证。",
+      "contentCheckedAt": "2026-12-11T09:59:18+08:00",
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "rank": 10,
+      "stars": 671,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+          "sha": "0bb5282dcf5b0daa162a5d843782eb39e5da0499"
+        }
+      ]
+    }
+  ]
+}
