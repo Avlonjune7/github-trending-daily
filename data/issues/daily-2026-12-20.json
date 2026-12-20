@@ -1,0 +1,227 @@
+{
+  "id": "daily-2026-12-20",
+  "period": "daily",
+  "date": "2026-12-20",
+  "collectedAt": "2026-12-20T09:56:29+08:00",
+  "title": "GitHub 热榜日报 · 官方前十",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "note": "北京时间 2026-12-20 09:56 读取 GitHub 官方 Trending 日榜，页面显示 14 个条目，仅收录原始顺序前 10 名；stars 为页面当时显示的 stars today，并非北京时间自然日结算。跨日期重复上榜正常保留。未取得符合本期日期与数值约束的同期历史快照，省略 metrics，增长率保持缺失，不以当前总 Star 估算。项目介绍依据官方仓库 README 核验；未逐项安装实测。",
+  "projects": [
+    {
+      "title": "GNM 三维人头模型生态",
+      "category": "科学计算",
+      "features": "提供可控三维人头统计模型及从单目图像、视频拟合头部网格的组件。",
+      "overview": "GNM 是 Google 开源的参数化三维人体建模研究生态。当前实际发布的是可控制身份、表情和头部姿态的 GNM Head，以及将单目 RGB 图像或视频拟合为三维头部网格的 GNM Prediction。仓库提供多框架后端和相关推理、可视化组件，完整人体模型仍属于项目目标。",
+      "deployment": "README 要求 Python 3.12 及以上，先建立独立环境，再按组件说明安装。Prediction 的渲染路径可能需要 LLVM，视频示例需 FFmpeg；可从官方示例开始测试头部建模和拟合。",
+      "reason": "适合计算机视觉、图形学或数字角色研究者，例如从单目素材估计可编辑的三维人头模型，或研究面部表情与姿态参数。",
+      "caution": "当前开源范围为头部模型与预测组件，不能据项目愿景视作已提供完整人体模型。渲染依赖随操作系统与后端变化，输出精度和适用性应按自己的数据验证。",
+      "contentCheckedAt": "2026-12-20T09:58:08+08:00",
+      "isNew": true,
+      "repo": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "rank": 1,
+      "stars": 351,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/google/GNM/blob/main/README.md",
+          "sha": "03b2c62f858ac9bbce3a1575070ce699d0b9289a"
+        }
+      ]
+    },
+    {
+      "title": "Cinetic 智能体动效制作技能",
+      "category": "媒体与娱乐",
+      "features": "指导编码智能体编写脚本、制作动画和剪辑，交付可继续编辑的影片与代码。",
+      "overview": "Cinetic Studio 是面向编码智能体的动效制作技能。用户给出发布片、功能演示或解说片的简要需求后，技能引导智能体编写脚本、制作画面动效、配合音乐节奏并检查导出结果。项目提供可运行的示例、合成效果和节奏检查工具，同时交付可修改的源代码。",
+      "deployment": "可按 README 通过 skills CLI 安装单独技能，或复制技能目录；Codex CLI 与 Claude Code 也有插件入口。本地渲染工具需要 Python 3.10 以上、FFmpeg 与可选的图形和音频依赖，也可配合自己的渲染器。",
+      "reason": "适合用编码智能体制作产品发布短片或功能演示的创作者，例如先按文字 brief 生成可编辑视频，再调整镜头、文字或节奏。",
+      "caution": "成片质量仍需人工审片和核对导出；本地工具有额外依赖。随项目提供的声音素材各有授权条件，使用时需逐项核对并在需要时署名。",
+      "contentCheckedAt": "2026-12-20T09:58:08+08:00",
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rank": 2,
+      "stars": 1319,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md",
+          "sha": "1a61ba4c23b157a970fbf8c444430a16fbc861a3"
+        }
+      ]
+    },
+    {
+      "title": "Agentic Awesome Skills 智能体技能目录",
+      "category": "开发工具",
+      "features": "汇集可单独安装的编码智能体技能，并提供检索、比较与预览工具。",
+      "overview": "Agentic Awesome Skills 是面向编码智能体的技能目录，收录按任务组织的 SKILL.md 文件。AAS Core 可帮助智能体检索与比较技能，用户也可浏览目录并单独安装所需技能。项目提供本地选择、清单校验和安装预览路径，强调先审查技能再应用。",
+      "deployment": "可通过目录查找技能，并按 README 使用 GitHub CLI 的技能预览与安装功能；Codex、Claude Code 等也有对应接入说明。若使用 AAS Core，本地模式可选择并验证技能清单后预览安装变更。",
+      "reason": "适合需要给编码智能体按需补充专项流程的团队，例如挑选数据库迁移或代码评审技能，先比较内容再引入自己的项目。",
+      "caution": "目录规模不代表每项技能都适合当前任务。README 明确结构与身份校验不能证明语义适配、安全或实际可用；托管插件也不能读取本地文件或代用户安装技能。",
+      "contentCheckedAt": "2026-12-20T09:58:08+08:00",
+      "isNew": true,
+      "repo": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "rank": 3,
+      "stars": 91,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/README.md",
+          "sha": "5d5b4dc47a24975fb445012546d9e9c00d172c89"
+        }
+      ]
+    },
+    {
+      "title": "Knolo 可验证知识镜像框架",
+      "category": "信息检索",
+      "features": "将智能体知识打包成可移植镜像，支持摘要校验、检索和本地收据。",
+      "overview": "Knolo 是面向智能体之间知识共享的开源框架。它把知识打包为可移植的 Knowledge Image，通过内容摘要固定版本，供另一个环境挂载和查询；检索可返回本地收据与状态根，便于追踪使用了哪个知识资产。V6 还提供基于证据图的确定性检索和验证接口。",
+      "deployment": "开发者可用 create-knolo-app 创建兼容应用，或安装官方 CLI 来检查、挂载和查询知识镜像；也可按 README 将固定版本的镜像通过 MCP 提供给宿主智能体。",
+      "reason": "适合需要跨应用共享可追溯知识的团队，例如将内部政策打包后交给多个智能体使用，并记录每次查询所用的镜像版本。",
+      "caution": "摘要和收据验证的是数据完整性及声明的证据条件，不证明知识主张真实。部分 Domain Pack 仍需人工审核；模型由宿主提供，语言及运行时的能力也并不完全一致。",
+      "contentCheckedAt": "2026-12-20T09:58:08+08:00",
+      "isNew": true,
+      "repo": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "rank": 4,
+      "stars": 21,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/HiveForensics-AI/knolo-core/blob/main/README.md",
+          "sha": "8e9bdff148210523056ac60bb9c84564a453c48a"
+        }
+      ]
+    },
+    {
+      "title": "工程实践 Agent Skills",
+      "category": "开发工具",
+      "features": "提供可组合的编码智能体技能，覆盖需求澄清、测试、调试与项目协作。",
+      "overview": "这是一组面向实际软件工程的轻量 Agent Skills。项目把需求澄清、共享术语、测试驱动开发、问题诊断等工作拆成可组合技能，让开发者按需选用并调整，而不是强制采用单一完整流程。",
+      "deployment": "可在 Claude Code、Codex、Copilot 等支持的宿主按 README 安装插件，也可用 skills CLI 复制可编辑文件。安装后在每个仓库运行一次 setup 技能，配置问题跟踪与文档位置。",
+      "reason": "适合希望给编码智能体加入明确反馈循环的开发团队，例如在改功能前先澄清需求，再用测试和调试技能验证结果。",
+      "caution": "插件安装与复制文件的更新方式不同；同一智能体同时安装两种路径会产生重复技能。技能提供流程指导，仍需结合项目约定和实际测试判断。",
+      "contentCheckedAt": "2026-12-16T10:00:07+08:00",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "rank": 5,
+      "stars": 1170,
+      "language": "Shell",
+      "contentSources": [
+        {
+          "url": "https://github.com/mattpocock/skills/blob/main/README.md",
+          "sha": "ec29f5a0ef61c31fd2314f48378877b97708087a"
+        }
+      ]
+    },
+    {
+      "title": "openpilot 辅助驾驶系统",
+      "category": "设备工具",
+      "features": "面向受支持车型与 comma 设备提供开源驾驶辅助软件及机器人系统基础。",
+      "overview": "openpilot 是 comma.ai 开发的开源机器人操作系统，目前主要用于为受支持汽车升级驾驶辅助能力。项目结合车载设备、车型适配和软件分支运行，并提供贡献文档、模拟测试与硬件测试信息；它仍属于需要人类驾驶员持续负责的辅助系统。",
+      "deployment": "在车辆中使用前需核对官方支持车型，准备 comma four 设备和对应车辆线束，再按官方安装指南选择发行版安装地址。开发者可阅读仓库贡献文档和工具目录；其他硬件不属于即插即用路径。",
+      "reason": "适合拥有兼容车型、愿意按官方方案安装并评估驾驶辅助功能的研究者或用户；开发者也可用仓库与文档研究车辆适配和安全测试。",
+      "caution": "README 明示软件为研究用途的 alpha 质量，用户须遵守当地法规并承担驾驶责任，不能将其当作自动驾驶。默认会上传部分行车数据，隐私设置与车型兼容性应在安装前核对。",
+      "contentCheckedAt": "2026-12-18T09:57:35+08:00",
+      "repo": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "rank": 6,
+      "stars": 382,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/commaai/openpilot/blob/master/README.md",
+          "sha": "ae850e51a2a814811a1443fb7fbb492915093ebc"
+        }
+      ]
+    },
+    {
+      "title": "anarlog 本地优先 AI 会议笔记",
+      "category": "协作工具",
+      "features": "从设备音频记录会议并整理笔记，支持本地转写与 SQLite 存储。",
+      "overview": "anarlog 是开源的本地优先会议笔记应用，不需要机器人加入会议。它从本机音频采集内容，可选择设备端语音转写，并把笔记和文字稿保存在本地 SQLite；摘要与问答可连接本地模型、用户自己的服务密钥或可选托管服务。",
+      "deployment": "macOS 15 及以上可通过 Homebrew 或官方 DMG 安装；Windows 和 Linux 提供测试版安装包。完成安装后按快速入门录制会议，并按设备能力选择本地转写或自选模型服务。",
+      "reason": "适合希望会议内容主要留在自己设备上的个人或团队，例如录音转写后在本地整理摘要，再导出 Markdown 进入自己的知识库。",
+      "caution": "Windows 与 Linux 版本仍为测试版；实时设备端转写需要支持的 Apple Silicon Mac，其他平台多为批处理。托管 AI、同步和共享属于可选云功能；会议录制应遵守参与者同意与当地规定。",
+      "contentCheckedAt": "2026-12-20T09:58:08+08:00",
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "rank": 7,
+      "stars": 595,
+      "language": "Rust",
+      "contentSources": [
+        {
+          "url": "https://github.com/fastrepl/anarlog/blob/main/README.md",
+          "sha": "82f7a3610cbd298cad58e6a8d36ce787cf403d98"
+        }
+      ]
+    },
+    {
+      "title": "NVIDIA PhysicsNeMo 物理 AI 框架",
+      "category": "科学计算",
+      "features": "基于 PyTorch 提供物理机器学习组件及端到端训练示例。",
+      "overview": "PhysicsNeMo 是 NVIDIA 开源的物理机器学习框架，面向科学计算和工程建模。它提供可复用的 PyTorch 模型组件、训练配方与示例，覆盖流体力学、天气、结构力学等问题，可用于构建代理模型、动力学预测或生成式物理模型。",
+      "deployment": "可按 README 选择 CUDA 13、CUDA 12 或基础 Python 包安装；也能从源码用 uv 配置环境。开始前需核对 pyproject 中的 Python、PyTorch 和可选依赖限制，再选相应示例运行。",
+      "reason": "适合需要用深度学习处理物理模拟或工程数据的研究团队，例如训练天气预测或流体力学的近似模型，并复用项目提供的示例配方。",
+      "caution": "CUDA 12 路径目前限 Linux，具体后端与版本需要匹配。某些示例会另行下载数据集或模型权重，许可、完整性和计算资源应在使用前核对；示例效果不代表自己的任务表现。",
+      "contentCheckedAt": "2026-12-20T09:58:08+08:00",
+      "isNew": true,
+      "repo": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "rank": 8,
+      "stars": 304,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/NVIDIA/physicsnemo/blob/main/README.md",
+          "sha": "8d54c23ffc4b11ba3230123b80c8f34939cff21e"
+        }
+      ]
+    },
+    {
+      "title": "DwarfStar 本地大模型推理引擎",
+      "category": "开发工具",
+      "features": "针对少数指定开源权重模型优化消费级硬件上的本地推理。",
+      "overview": "DwarfStar 是面向部分指定模型和硬件组合的原生推理引擎。它将模型加载、提示词格式、工具调用、KV 状态、HTTP 服务和编码智能体一起测试，提供终端交互、服务器和本地代理入口；目标是在高内存个人设备或多卡系统上运行较大模型。",
+      "deployment": "克隆仓库后按 Metal、DGX Spark、Strix Halo 或 CUDA 多卡指南选择构建方式，再下载项目提供的对应 GGUF 模型文件；构建完成后可运行交互 CLI、编码智能体或本地 HTTP 服务。",
+      "reason": "适合拥有相应高内存 Mac 或 GPU 工作站、想自行运行支持模型的开发者，例如在本机搭建推理服务并评估指定模型的速度与能力。",
+      "caution": "项目明确标为快速变化的 beta 质量，可能出现回归。它不是通用 GGUF 运行器，仅支持项目指定的模型文件；内存和硬件要求较高，需按平台指南评估。",
+      "contentCheckedAt": "2026-12-20T09:58:08+08:00",
+      "isNew": true,
+      "repo": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "rank": 9,
+      "stars": 77,
+      "language": "C",
+      "contentSources": [
+        {
+          "url": "https://github.com/antirez/ds4/blob/main/README.md",
+          "sha": "eafda00ba754cdbe4b726733e6b9556eb568cb4d"
+        }
+      ]
+    },
+    {
+      "title": "HexStrike AI 安全测试 MCP 平台",
+      "category": "安全与隐私",
+      "features": "通过 MCP 将安全工具和智能体接入获授权的渗透测试工作流。",
+      "overview": "HexStrike AI 是面向安全测试的 MCP 平台，连接兼容的 AI 客户端、任务代理和多种安全工具。项目提供工具选择、进程管理、测试结果展示及报告界面，用于辅助侦察、漏洞验证和授权范围内的安全评估；实际能力取决于已安装的工具与环境。",
+      "deployment": "按官方 README 准备 Python 虚拟环境并安装项目依赖，再按需要安装外部安全工具、启动 MCP 服务，最后按客户端说明连接 Claude Desktop、Cursor 或其他兼容客户端。建议先在隔离测试环境中配置。",
+      "reason": "适合有书面授权和明确测试范围的安全团队，例如在实验室或约定目标上让智能体协调多项检查，再由人员审核发现和报告。",
+      "caution": "README 提醒智能体可调用具有强系统权限的工具，应使用隔离环境并保持人工监督。仅能测试自有或获授权系统；正式部署还需考虑认证，项目宣传的工具数量不代表每台机器默认可用。",
+      "contentCheckedAt": "2026-12-20T09:58:08+08:00",
+      "isNew": true,
+      "repo": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "rank": 10,
+      "stars": 299,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/0x4m4/hexstrike-ai/blob/master/README.md",
+          "sha": "eeb3b3e8585051339189cdf10f49e5cdcd60c8ac"
+        }
+      ]
+    }
+  ]
+}
