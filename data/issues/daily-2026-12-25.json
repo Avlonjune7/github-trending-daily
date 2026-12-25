@@ -1,0 +1,235 @@
+{
+  "id": "daily-2026-12-25",
+  "period": "daily",
+  "date": "2026-12-25",
+  "collectedAt": "2026-12-25T10:04:58+08:00",
+  "title": "GitHub 热榜日报 · 官方前十",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "note": "北京时间 2026-12-25 10:04 读取 GitHub 官方 Trending 日榜，页面显示 18 个条目，仅按原始顺序收录前 10 名；stars 为页面当时显示的 stars today，并非北京时间自然日结算。跨日期重复上榜正常保留。未取得符合本期日期与数值约束的同期历史快照，省略 metrics，增长率保持缺失，不以当前总 Star 估算。项目介绍依据官方仓库 README 核验；未逐项安装实测。",
+  "projects": [
+    {
+      "title": "UI UX Pro Max 设计智能体技能",
+      "category": "前端与设计",
+      "features": "检索界面风格与设计规则，并生成面向项目的配色、字体和布局方案。",
+      "overview": "UI UX Pro Max 是给多种编码智能体使用的 UI/UX 技能。它把产品类型、界面风格、配色、字体及交互规则组织为可检索资料，并可根据项目需求生成设计系统，供智能体制作网站、应用页面和界面改版时参考。",
+      "deployment": "可按官方 README 安装 ui-ux-pro-max-cli，在项目中运行 uipro init 并选择所用智能体；搜索脚本需要 Python 3。随后向智能体描述页面任务，或使用设计系统命令取得建议。",
+      "reason": "适合制作落地页、仪表盘或移动端界面的设计与开发人员，需要在编码前快速整理视觉方向和可复查的设计约束。",
+      "caution": "生成的方案仍需针对品牌、内容、响应式布局和无障碍要求人工审查；README 区分基础版与付费版，不能把付费功能视作仓库默认能力。",
+      "contentCheckedAt": "2026-12-25T10:06:39+08:00",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank": 1,
+      "stars": 1251,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md",
+          "sha": "715778ef973a23cb6fb006b03b41839e06fb15e4"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "title": "Gemini DemoLab 创意开发技能集",
+      "category": "前端与设计",
+      "features": "提供前端设计、深入研究、视效页面和研究图表等可安装的智能体技能。",
+      "overview": "Gemini DemoLab 是 Gemini 团队发布的创意、前端和实验性 Agent Skills 集合。仓库包含深度研究、前端设计、视差叙事页面和研究可视化等技能，让兼容的编码智能体在具体任务中读取相应工作流程。",
+      "deployment": "可按 README 使用 npx skills add google-gemini/demolab --skill 选择单项技能，或通过所用编码智能体的插件安装方式接入；安装后在相应任务中调用并核对生成结果。",
+      "reason": "适合用智能体制作网站与交互演示的团队，也可用于需要带来源研究报告或图表的项目探索。",
+      "caution": "README 明确该仓库不是受官方支持的 Google 产品；部分技能依赖特定 Gemini 模型、图像能力或外部工具，效果与费用需按实际环境核对。",
+      "contentCheckedAt": "2026-12-25T10:06:39+08:00",
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "rank": 2,
+      "stars": 560,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/google-gemini/demolab/blob/main/README.md",
+          "sha": "a511db61087e333570faa1ae0a7dfa55ae1ebd89"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "title": "Google 产品 Agent Skills 目录",
+      "category": "开发工具",
+      "features": "提供面向 Google Cloud 等产品的智能体技能，指导部署、排障和开发任务。",
+      "overview": "google/skills 是 Google 产品和技术的 Agent Skills 集合，涵盖云资源、AI 与机器学习、基础设施以及开发流程。每项技能提供针对具体产品或任务的说明，让兼容的编码智能体按需读取和使用；仓库本身是技能目录，不代替实际云资源或产品权限。",
+      "deployment": "在安装 Node.js 与 npx 后，可按官方 README 用 skills CLI 选择所需技能、目标智能体和项目或全局范围；已有技能可通过更新命令同步。云产品操作仍需另行配置相应账号和权限。",
+      "reason": "适合使用 Google Cloud 或相关开发技术的团队，例如为智能体加入 GKE 排障或云架构指导，再依项目实际环境执行。",
+      "caution": "技能内容需要结合当前产品文档与项目权限核对，安装技能不会自动授予云访问权。选择全量安装会增加本地技能数量，应按实际任务挑选并审查。",
+      "contentCheckedAt": "2026-12-23T10:02:27+08:00",
+      "repo": "google/skills",
+      "url": "https://github.com/google/skills",
+      "rank": 3,
+      "stars": 267,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/google/skills/blob/main/README.md",
+          "sha": "6087c940ba5b3b5b903c5a83a37cdcc2eb762e9b"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "title": "NOCA 隔离桌面智能体研究工具",
+      "category": "AI 与智能体",
+      "features": "从终端管理隔离环境中的桌面智能体任务，并记录操作、审批与结果。",
+      "overview": "NOCA 是 NVIDIA 的实验性计算机使用智能体工具，面向研究人员在独立目标机器上运行桌面、浏览器和终端任务。CLI 管理目标虚拟机与 OpenShell 沙箱，智能体通过受控服务操作目标会话；规划、执行和评估可配置模型，操作轨迹与审批记录可供复查。",
+      "deployment": "按官方快速入门准备 macOS、Linux 或 Windows WSL2 环境、Docker 与签名验证工具，安装 CLI 并配置模型端点，再连接 Ubuntu 桌面目标，运行示例任务并查看记录。WSL2 需另备可 SSH 访问的桌面。",
+      "reason": "适合研究计算机使用智能体的安全边界和行为，例如比较不同模型在隔离桌面任务中的操作、失败与人工审批记录。",
+      "caution": "项目明确处于实验阶段；模型调用可能收费，CLI 与目标机需要多项环境准备。沙箱与目标桌面分离，但目标控制器仍按目标用户权限操作，须设置文件、网络和工具审批范围。",
+      "contentCheckedAt": "2026-12-23T10:02:27+08:00",
+      "repo": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "rank": 4,
+      "stars": 1669,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/NVIDIA/NOCA/blob/main/README.md",
+          "sha": "f6356a4eb498487c78a91bd8b96bd8d78aa1f36a"
+        },
+        {
+          "url": "https://github.com/NVIDIA/NOCA/blob/main/hosted_docs/docs/quickstart/index.mdx",
+          "sha": "ada8f6ed13d6115fb94c6d1982b53f3104cc11c9"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "title": "Pi 可扩展编码智能体运行框架",
+      "category": "开发工具",
+      "features": "提供轻量编码智能体 CLI，并支持扩展、技能、模板及多种运行接口。",
+      "overview": "Pi 是可定制的编码智能体运行框架，提供交互式终端体验，也支持通过扩展、技能、提示模板和主题调整工作方式。开发者可以在命令行使用，也能通过 RPC 或 SDK 把它接入自己的工具和自动化流程。",
+      "deployment": "可按官方安装脚本或使用 npm 安装 @earendil-works/pi-coding-agent；完成模型登录或配置后运行 pi，再按项目需要加入技能和扩展。使用 npm 路径需核对 README 所列 Node.js 版本。",
+      "reason": "适合希望自己控制智能体界面与工作流程的开发者，例如在终端中处理代码任务，或把智能体能力嵌入本地工具。",
+      "caution": "Pi 默认以启动用户的权限访问文件、进程、网络和凭据，README 明确没有内建权限沙箱。处理不可信仓库或命令时应自行设置容器或其他隔离环境，并审查扩展。",
+      "contentCheckedAt": "2026-12-25T10:06:39+08:00",
+      "repo": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "rank": 5,
+      "stars": 422,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/earendil-works/pi/blob/main/README.md",
+          "sha": "54775a545d36a74e390d47b82904cac83835ad70"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "title": "Orca 桌面 AI 开发工作台",
+      "category": "开发工具",
+      "features": "在桌面整合编码智能体、终端、差异审查与并行工作区，并可配对手机端。",
+      "overview": "Orca 是围绕现有编码智能体构建的桌面开发工作台。它将聊天与终端、多个智能体任务、Git 差异审查和并行工作树放在同一界面，支持远程连接及手机端配对，帮助开发者跟踪和检查 AI 产生的改动。",
+      "deployment": "可从项目官网或 GitHub Releases 下载 macOS、Windows、Linux 桌面版；macOS 也可用 README 给出的完整 Homebrew cask 名称安装。打开应用后接入所支持的编码智能体，再在工作区中审查任务和差异。",
+      "reason": "适合同时使用多个编码智能体的开发者，例如并行处理功能分支、检查各自的代码改动，或离开电脑时从手机查看任务进度。",
+      "caution": "Orca 依赖所连接智能体及其各自的认证和权限；并行工作树与远程任务仍需人工检查代码、凭据访问和合并冲突。手机端须与桌面端配对，具体功能以当前版本为准。",
+      "contentCheckedAt": "2026-12-25T10:06:39+08:00",
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "rank": 6,
+      "stars": 3035,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/stablyai/orca/blob/main/README.md",
+          "sha": "c2a1aba54d3eb8a91ebb5053baa5ed3de7ccfcbe"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "title": "Reverse API Engineer 接口客户端生成工具",
+      "category": "开发工具",
+      "features": "记录获准访问网站的浏览器请求，并从流量生成带类型的 API 客户端。",
+      "overview": "Reverse API Engineer 是把网站交互转为客户端代码的开发工具。用户或智能体在浏览器中执行目标操作，工具采集相关网络流量，再由所选模型分析请求并生成多种语言的 API 客户端；手动、智能体和重用既有采集结果的模式可按任务选择。",
+      "deployment": "可在受支持平台的 Python 3.11 以上环境使用 uv 或 pip 安装 CLI；默认智能体模式会准备 Node.js 浏览器工具，手动模式需本机 Chrome 或额外安装 Playwright。配置模型后，在有权访问的网站上采集交互。",
+      "reason": "适合为自己维护或获许可集成的网站补充客户端的开发者，例如从已知网页流程整理请求格式，再审查生成代码并接入内部工具。",
+      "caution": "生成代码需在本地审查并测试，站点的反爬机制可能阻断采集。浏览器会话中的 Cookie 与私有数据须按授权范围处理；当前加密依赖不支持 Intel macOS 和 32 位 Windows。",
+      "contentCheckedAt": "2026-12-25T10:06:39+08:00",
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "rank": 7,
+      "stars": 986,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/kalil0321/reverse-api-engineer/blob/main/README.md",
+          "sha": "7cefe5ed9c1a8c667abe35ea086fe274fde5f6f9"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "title": "prompts.chat 提示词与智能体目录",
+      "category": "信息检索",
+      "features": "收录可浏览的 AI 提示词，并提供机器人团队、学习指南及自托管入口。",
+      "overview": "prompts.chat 是面向 AI 对话模型的提示词集合，可在网站浏览，也以仓库文档和 CSV 提供数据。项目还提供机器人与团队目录、交互式提示工程指南，以及用于建立个人提示词库的自托管路径。",
+      "deployment": "可直接在 prompts.chat 浏览并复制提示词，或读取仓库的 PROMPTS.md、CSV 数据；若要自建，可按 README 用 npx prompts.chat new 创建项目并完成初始化。",
+      "reason": "适合需要搜集和比较提示词的使用者与教学团队，也适合建立内部可维护的提示词清单。",
+      "caution": "提示词只是任务起点，输出质量取决于模型和上下文，敏感资料不应直接贴入不受控的服务。机器人目录中的安装步骤和权限应逐项核对。",
+      "contentCheckedAt": "2026-12-25T10:06:39+08:00",
+      "repo": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "rank": 8,
+      "stars": 127,
+      "language": "MDX",
+      "contentSources": [
+        {
+          "url": "https://github.com/f/prompts.chat/blob/main/README.md",
+          "sha": "11855baf750b0ec924fc3267ea9d6eb321a4bb40"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "title": "Deep-Live-Cam 实时换脸工具",
+      "category": "媒体与娱乐",
+      "features": "在实时摄像头及图像视频处理中替换人脸，并提供面部遮罩和多人映射。",
+      "overview": "Deep-Live-Cam 是用于实时视频、图片和视频文件的人脸替换工具。项目支持选择源人脸和摄像头进行实时预览，也提供额头调整、嘴部遮罩、多人面孔映射等控制，用于表演或媒体制作中的视觉效果。",
+      "deployment": "可按官方 README 在支持的 Python 环境准备 ffmpeg、模型文件与虚拟环境，再安装依赖并运行 run.py；CPU 可运行，GPU 加速需按设备选择额外执行后端。",
+      "reason": "适合经参与者同意的直播演出、影视预演或视频特效制作，特别是需要即时预览替换效果的场景。",
+      "caution": "README 提醒须取得真实人物的同意并标示合成内容。手动安装涉及模型下载和平台依赖，较耗资源；不当使用可能侵犯肖像权或误导观众。",
+      "contentCheckedAt": "2026-12-25T10:06:39+08:00",
+      "repo": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "rank": 9,
+      "stars": 450,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/hacksider/Deep-Live-Cam/blob/main/README.md",
+          "sha": "92892c01fa751f06106a81b0e01ac41a3e52e240"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "title": "Open Code Review AI 代码审查工具",
+      "category": "开发工具",
+      "features": "分析 Git 差异或整个文件，生成带代码行定位的 AI 审查意见。",
+      "overview": "Open Code Review 是阿里巴巴开源的 AI 代码审查 CLI。它选择需要审查的 Git 差异并按关联文件分组，让智能体读取必要上下文、查找潜在缺陷，再由独立的定位与反思模块校正评论；也可用扫描模式检查没有有效差异的完整文件。",
+      "deployment": "Windows、macOS、Linux 均可使用，需 Git 2.41 以上。可通过 npm 安装 ocr CLI 或安装 Agent Skills；原生模式需配置 OCR 模型端点，委托模式使用宿主智能体已有的模型认证，但两种模式都需 CLI。",
+      "reason": "适合需要对日常提交或较大改动进行辅助审查的开发团队，例如在合并前检查相关文件并把带行号的意见交给人员确认。",
+      "caution": "审查所需代码可能传至配置的模型端点，需核对保密范围与费用。AI 评论可能误报或漏报，仍须测试和人工评审；委托模式使用宿主认证，不等同于原生模式已配置独立 API 凭据。",
+      "contentCheckedAt": "2026-12-25T10:06:39+08:00",
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "rank": 10,
+      "stars": 444,
+      "language": "Go",
+      "contentSources": [
+        {
+          "url": "https://github.com/alibaba/open-code-review/blob/main/README.md",
+          "sha": "522abc9aa30591ede1d286435c8bd7fd5d3b0d74"
+        }
+      ],
+      "isNew": true
+    }
+  ]
+}
