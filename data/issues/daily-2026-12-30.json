@@ -1,0 +1,231 @@
+{
+  "id": "daily-2026-12-30",
+  "period": "daily",
+  "date": "2026-12-30",
+  "collectedAt": "2026-12-30T10:04:04+08:00",
+  "title": "GitHub 热榜日报 · 官方前十",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "note": "北京时间 2026-12-30 读取 GitHub 官方 Trending 日榜，页面显示 11 个条目，仅按原始顺序收录前 10 名；stars 为页面当时显示的 stars today，并非北京时间自然日结算。跨日期重复上榜正常保留。未取得符合本期日期与数值约束的同期历史快照，省略 metrics，增长率保持缺失，不以当前总 Star 估算。项目介绍依据官方仓库 README 核验；未逐项安装实测。",
+  "projects": [
+    {
+      "title": "Agent Sprite Forge 游戏美术技能集",
+      "category": "游戏工具",
+      "features": "借助编码智能体制作角色动作、场景素材和可在浏览器试玩的 2D 游戏。",
+      "overview": "Agent Sprite Forge 是面向 Claude Code、Codex 等编码智能体的游戏美术技能集。它可从创作要求生成角色、动作、地图和场景素材，并用仓库工具整理动画与导出结果；当前 README 也展示从素材延伸到可在浏览器运行的游戏原型。",
+      "deployment": "可按官方 README 在 Python 环境安装依赖，并把技能接入所用智能体后开启新会话。部分视频流程需要 ffmpeg 5.1 以上，某些场景制作需要 Blender；图像生成使用已登录的支持客户端或另配 API。",
+      "reason": "适合制作原创 2D 游戏原型的独立开发者，例如先确定角色画风，再扩展动作和场景，最后检查浏览器原型的实际表现。",
+      "caution": "生成的造型、动作和导出结果仍需人工审查，复杂动作可能需要重做。模型服务条款决定生成资产的使用权；不同路线的工具和硬件要求并不相同。",
+      "contentCheckedAt": "2026-12-30T10:05:27+08:00",
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rank": 1,
+      "stars": 2086,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md",
+          "sha": "18be42dfd89b9454e53cf4924ee77991e85c9623"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "title": "Decepticon 授权红队智能体",
+      "category": "安全与隐私",
+      "features": "在批准的目标范围内组织安全演练流程、攻击链验证和证据整理。",
+      "overview": "Decepticon 是面向专业红队的自主智能体系统。操作员先定义获授权的目标与交战规则，再由系统协调侦察、验证和报告。当前开源发行版提供终端 CLI 与 Docker Compose 服务栈，也可供外部智能体通过 MCP 接入。",
+      "deployment": "可按官方最终版开源 Release 的说明安装 CLI 与 Docker Compose 服务栈，准备 Docker、Compose v2 和模型配置，再执行引导配置；外部智能体可按文档连接 MCP。",
+      "reason": "适合已有书面授权和明确交战规则的安全团队，在隔离测试环境中验证攻击链并整理演练证据。",
+      "caution": "只能对取得明确书面授权的目标使用，操作员须持续审核范围和行为。桌面应用尚未发布，移动端也不在当前开源安装包中；模型和容器服务需自行配置，展示结果不代表所有目标表现。",
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 2,
+      "stars": 2508,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/BitterSecurity/Decepticon/blob/main/README.md",
+          "sha": "ff57e870ea6439f560147bd0d948f1a298caf470"
+        }
+      ],
+      "isNew": false,
+      "contentCheckedAt": "2026-12-29T10:02:22+08:00"
+    },
+    {
+      "title": "Horizon 个性化资讯简报工具",
+      "category": "资讯与监测",
+      "features": "汇聚多种新闻来源，按自定义规则筛选、去重并生成每日简报。",
+      "overview": "Horizon 是可自行运行的个性化资讯处理工具。它抓取 RSS、Hacker News、Reddit、Telegram、GitHub 等来源，按主题配置评分标准、阈值和篇幅配额，合并重复报道，再生成带背景和讨论线索的多语言 Markdown 简报。",
+      "deployment": "可在 Python 3.11.5 以上环境克隆仓库，用 uv 安装依赖并运行 horizon-wizard 配置来源和模型，再运行 horizon 生成简报；也可用智能体技能辅助配置。",
+      "reason": "适合希望从多个来源制作固定主题日报的个人或编辑团队，例如每天汇总技术新闻并控制不同栏目所占篇幅。",
+      "caution": "部分来源及扩展需要外部账号、API 或额外浏览器依赖，模型调用可能产生费用。摘要与评分由配置和模型决定，重要事实仍应回看原文。",
+      "contentCheckedAt": "2026-12-29T10:02:22+08:00",
+      "repo": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "rank": 3,
+      "stars": 1197,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/Thysrael/Horizon/blob/main/README.md",
+          "sha": "85724ae4378ffb1e8cfeacf36e3d054d3e8025c1"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "title": "Agent WeChat 开源微信客户端",
+      "category": "协作工具",
+      "features": "通过桌面界面、命令行和接口使用微信，并可按授权接入智能体。",
+      "overview": "Agent WeChat 是以 Rust 实现的开源微信客户端替代方案，提供桌面应用、wx 命令行、HTTP/WebSocket 接口及 OpenClaw 插件。它们共用后端，可处理聊天、群组、文件、音视频和部分个人资料操作；也能在官方 Linux 客户端关闭时读取兼容的本地配置文件。",
+      "deployment": "可从官方 Releases 下载桌面安装包，添加微信配置并在手机上确认登录；开发者可安装 @agent-wechat/cli，运行 wx serve 后使用命令行或 API。语音和视频功能需要 FFmpeg，OpenClaw 接入需另外安装插件并设置会话白名单。",
+      "reason": "适合需要在桌面端集中处理微信消息，或在获得账号授权后把特定会话接入内部工作流的开发者与小团队。",
+      "caution": "项目可访问聊天记录、联系人和支付相关状态，须保护登录配置与接口凭据，并限制智能体可接触的会话。官方 Linux 配置文件只能在原客户端关闭时由一个写入者使用；自动操作应遵守平台规则。",
+      "repo": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "rank": 4,
+      "stars": 1877,
+      "language": "Rust",
+      "contentSources": [
+        {
+          "url": "https://github.com/thisnick/agent-wechat/blob/main/README.md",
+          "sha": "162636cdab12c778708788ef7fb2550e2772a996"
+        }
+      ],
+      "isNew": false,
+      "contentCheckedAt": "2026-12-29T10:02:22+08:00"
+    },
+    {
+      "title": "Raea 本地创意渲染引擎",
+      "category": "媒体与娱乐",
+      "features": "用 React 和 TypeScript 制作视频、动态画面、3D 场景与可玩的游戏。",
+      "overview": "Raea 是面向创作者与智能体的本地渲染应用和引擎。用户在应用中描述目标，智能体编写 React 与 TypeScript 作品，再用本机 GPU 渲染；作品可在时间线或 3D 场景中查看、修改和反馈，也能输出视频或独立游戏。",
+      "deployment": "可从官网或仓库 Releases 获取 macOS、Linux、Windows 版本；安装后用应用界面创作，或用 raea init 建立项目并以 raea render 输出作品。引擎无需账号，智能体接入需安装相应技能。",
+      "reason": "适合希望用代码和智能体迭代短视频、动效或交互原型的创作者，例如先生成片段，再在时间线标注修改并导出。",
+      "caution": "README 明确当前发行仍属实验阶段，尤其 Linux 与 Windows 可能不稳定；Windows 需要 DirectX 12 或 Vulkan 驱动。免费应用与引擎之外，云存储和跨设备搜索属于付费方案，使用前应核对许可。",
+      "repo": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "rank": 5,
+      "stars": 295,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/shinyobjectz/raea/blob/main/README.md",
+          "sha": "7452aab96fa74042cdcce518a974ed8daef43b52"
+        }
+      ],
+      "isNew": true,
+      "contentCheckedAt": "2026-12-30T10:05:27+08:00"
+    },
+    {
+      "title": "RAGFlow 检索增强与智能体平台",
+      "category": "信息检索",
+      "features": "解析多源文档，构建带引用的知识检索和智能体问答流程。",
+      "overview": "RAGFlow 是开源检索增强生成平台，把复杂文档的解析、分块、检索和智能体工作流组合在一起。它支持多类数据源、可视化调整文本块、追溯回答引用，并能将文档或数据集整理为结构化知识成果，供问答系统使用。",
+      "deployment": "可先试用官方云服务；自托管可按 README 以 Docker Compose 启动指定发行版，再配置模型服务、嵌入模型及重排模型。源码启动主要用于开发调试。",
+      "reason": "适合需要从内部手册、报告等资料建立可回查问答系统的团队，例如导入大量文档后检查分块和引用，再接入业务助手。",
+      "caution": "README 建议自托管起步配置为 4 核 CPU、16 GB 内存、50 GB 磁盘，并要求较新 Docker 与 Compose；模型与解析任务可能增加资源消耗。回答仍需核对原文引用和权限设置。",
+      "repo": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "rank": 6,
+      "stars": 280,
+      "language": "Go",
+      "contentSources": [
+        {
+          "url": "https://github.com/infiniflow/ragflow/blob/main/README.md",
+          "sha": "a4ab49c0e7daa2aa160a77b244140f56ba870ba5"
+        }
+      ],
+      "isNew": true,
+      "contentCheckedAt": "2026-12-30T10:05:27+08:00"
+    },
+    {
+      "title": "Agent Reach 多平台信息读取工具",
+      "category": "信息检索",
+      "features": "为智能体接入网页、视频字幕及社区内容的搜索和只读查询能力。",
+      "overview": "Agent Reach 是面向个人智能体的多平台信息读取工具。开源本地版提供网页、B站、YouTube、V2EX、GitHub 等渠道的搜索与内容读取，并可选接入需要登录的平台；云端版通过远程 MCP 提供另一种接入方式。",
+      "deployment": "可按官方仓库 docs/install.md 的说明从 GitHub Release 安装本地版，并按需配置渠道；支持远程 MCP 的客户端可选择云端版并完成授权。首次使用需登录的平台由用户本人操作。",
+      "reason": "适合让个人智能体汇总公开社区讨论或视频字幕的用户，例如把多个平台对同一工具的评价整理成可回查的资料。",
+      "caution": "本地版可能复用浏览器登录态，平台自动访问仍需遵守各站规则；云端版按量收费。README 明确 PyPI 同名包与本项目无关，安装应核对官方仓库来源。",
+      "contentCheckedAt": "2026-12-29T10:02:22+08:00",
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "rank": 7,
+      "stars": 1676,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/Panniantong/Agent-Reach/blob/main/README.md",
+          "sha": "9e166cbbd3a1555b627639c1b199c49ba2b45507"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "title": "工程实践 Agent Skills",
+      "category": "开发工具",
+      "features": "提供可组合的编码智能体技能，覆盖需求澄清、测试、调试与项目协作。",
+      "overview": "这是一组面向实际软件工程的轻量 Agent Skills。项目把需求澄清、共享术语、测试驱动开发、问题诊断等工作拆成可组合技能，让开发者按需选用并调整，而不是强制采用单一完整流程。",
+      "deployment": "可在 Claude Code、Codex、Copilot 等支持的宿主按 README 安装插件，也可用 skills CLI 复制可编辑文件。安装后在每个仓库运行一次 setup 技能，配置问题跟踪与文档位置。",
+      "reason": "适合希望给编码智能体加入明确反馈循环的开发团队，例如在改功能前先澄清需求，再用测试和调试技能验证结果。",
+      "caution": "插件安装与复制文件的更新方式不同；同一智能体同时安装两种路径会产生重复技能。技能提供流程指导，仍需结合项目约定和实际测试判断。",
+      "contentCheckedAt": "2026-12-16T10:00:07+08:00",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "rank": 8,
+      "stars": 1134,
+      "language": "Shell",
+      "contentSources": [
+        {
+          "url": "https://github.com/mattpocock/skills/blob/main/README.md",
+          "sha": "ec29f5a0ef61c31fd2314f48378877b97708087a"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "title": "Impeccable 智能体界面设计技能",
+      "category": "前端与设计",
+      "features": "为编码智能体提供界面设计改进、评审和规则检测技能。",
+      "overview": "Impeccable 是面向编码智能体的界面设计技能与检查工具。它提供针对排版、布局、色彩、动效等任务的指令，以及设计评审、可访问性和性能检查；规则检测器还可对常见的界面问题给出确定性提示，辅助迭代已有页面。",
+      "deployment": "可在项目目录按官方 README 用 npx impeccable install 安装技能，重载支持的编码工具后运行 impeccable init 建立项目背景，再针对单个页面或组件使用 critique、audit 等命令。",
+      "reason": "适合用 AI 维护网站或管理后台的前端团队，例如先审查一个定价区块的可用性，再逐项调整并复查结果。",
+      "caution": "安装与初始化会在项目中写入技能和背景文件，需先审查变更范围；评审与规则检测只是辅助判断，不能替代实际用户测试。浏览器实时模式会修改本地代码，使用前应确认项目权限。",
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "rank": 9,
+      "stars": 561,
+      "language": "Rust",
+      "contentSources": [
+        {
+          "url": "https://github.com/pbakaus/impeccable/blob/main/README.md",
+          "sha": "ac4dedf50913431ee412e0ded8a2aeda0d05c11c"
+        }
+      ],
+      "isNew": true,
+      "contentCheckedAt": "2026-12-30T10:05:27+08:00"
+    },
+    {
+      "title": "Everything 开源应用集合",
+      "category": "办公与生产力",
+      "features": "以单一仓库汇集文档、表格、设计、协作等软件的开源替代项目。",
+      "overview": "Everything Project 是一个将多类常用软件重新实现为开源应用的项目集合，仓库按办公、协作、创意、工程、生产力等板块组织多个子项目，并提供部分在线体验入口与源码。它更像应用目录和单仓库集合，而非一款统一安装的软件。",
+      "deployment": "可先从 README 按类别找到目标应用及在线入口；本地开发需 Node.js 22.12 以上，克隆仓库后进入对应的 src 子目录安装依赖并启动该应用。",
+      "reason": "适合想试用或改造开源办公软件的开发者，例如从表格或白板子项目入手，评估能否满足内部使用需求。",
+      "caution": "各子项目的成熟度、在线入口和安装步骤可能不同，需要逐项核对；仓库说明第三方库可能另有许可证。",
+      "contentCheckedAt": "2026-12-28T10:00:55+08:00",
+      "repo": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "rank": 10,
+      "stars": 692,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/HeyPuter/everything/blob/main/README.md",
+          "sha": "971a264fff68d87ee6b8149c5488ccc06c36cb75"
+        }
+      ],
+      "isNew": true
+    }
+  ]
+}
