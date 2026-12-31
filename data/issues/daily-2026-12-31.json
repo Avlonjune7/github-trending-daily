@@ -1,0 +1,231 @@
+{
+  "id": "daily-2026-12-31",
+  "period": "daily",
+  "date": "2026-12-31",
+  "collectedAt": "2026-12-31T10:00:16+08:00",
+  "title": "GitHub 热榜日报 · 官方前十",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "note": "北京时间 2026-12-31 10:00 读取 GitHub 官方 Trending 日榜，页面显示 16 个条目，仅按原始顺序收录前 10 名；stars 为页面当时显示的 stars today，并非北京时间自然日结算。跨日期重复上榜正常保留。未取得符合本期日期与数值约束的同期历史快照，省略 metrics，增长率保持缺失，不以当前总 Star 估算。项目介绍依据官方仓库 README 核验；未逐项安装实测。Agent WeChat 当前 README 宣布暂停开发并移除发布包，故按当前状态介绍。",
+  "projects": [
+    {
+      "title": "Cursor 官方插件仓库",
+      "category": "开发工具",
+      "features": "汇集 Cursor 官方及合作方的独立插件，连接常用开发工具、框架和服务。",
+      "overview": "这是 Cursor 的插件集合仓库。每个插件位于独立目录，并以 .cursor-plugin/plugin.json 描述自身；仓库持续增加开发工具、生产力与集成等用途的插件，供用户按需为编码智能体增添技能或外部服务连接。",
+      "deployment": "先在仓库插件列表中选择所需目录，查看该插件的说明和清单，再按 Cursor 插件安装方式接入。不同插件涉及的服务、账号与配置应分别核对。",
+      "reason": "适合已使用 Cursor 的开发者，按项目需要补充代码审查、文档或第三方工具能力。例如只选择与当前开发流程相关的插件。",
+      "caution": "仓库包含不同作者与第三方集成，权限、凭据、维护状态和费用各不相同；不能把列表中所有插件视作默认安装或无需配置。",
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "rank": 1,
+      "stars": 2574,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/cursor/plugins/blob/main/README.md",
+          "sha": "f42d32412ff45e295fded220ec373668f200100f"
+        }
+      ],
+      "contentCheckedAt": "2026-12-31T10:01:12+08:00",
+      "isNew": true
+    },
+    {
+      "title": "Agent Sprite Forge 游戏美术技能集",
+      "category": "游戏工具",
+      "features": "借助编码智能体制作角色动作、场景素材和可在浏览器试玩的 2D 游戏。",
+      "overview": "Agent Sprite Forge 是面向 Claude Code、Codex 等编码智能体的游戏美术技能集。它可从创作要求生成角色、动作、地图和场景素材，并用仓库工具整理动画与导出结果；当前 README 也展示从素材延伸到可在浏览器运行的游戏原型。",
+      "deployment": "可按官方 README 在 Python 环境安装依赖，并把技能接入所用智能体后开启新会话。部分视频流程需要 ffmpeg 5.1 以上，某些场景制作需要 Blender；图像生成使用已登录的支持客户端或另配 API。",
+      "reason": "适合制作原创 2D 游戏原型的独立开发者，例如先确定角色画风，再扩展动作和场景，最后检查浏览器原型的实际表现。",
+      "caution": "生成的造型、动作和导出结果仍需人工审查，复杂动作可能需要重做。模型服务条款决定生成资产的使用权；不同路线的工具和硬件要求并不相同。",
+      "contentCheckedAt": "2026-12-30T10:05:27+08:00",
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rank": 2,
+      "stars": 2326,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md",
+          "sha": "18be42dfd89b9454e53cf4924ee77991e85c9623"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "title": "工程实践 Agent Skills",
+      "category": "开发工具",
+      "features": "提供可组合的编码智能体技能，覆盖需求澄清、测试、调试与项目协作。",
+      "overview": "这是一组面向实际软件工程的轻量 Agent Skills。项目把需求澄清、共享术语、测试驱动开发、问题诊断等工作拆成可组合技能，让开发者按需选用并调整，而不是强制采用单一完整流程。",
+      "deployment": "可在 Claude Code、Codex、Copilot 等支持的宿主按 README 安装插件，也可用 skills CLI 复制可编辑文件。安装后在每个仓库运行一次 setup 技能，配置问题跟踪与文档位置。",
+      "reason": "适合希望给编码智能体加入明确反馈循环的开发团队，例如在改功能前先澄清需求，再用测试和调试技能验证结果。",
+      "caution": "插件安装与复制文件的更新方式不同；同一智能体同时安装两种路径会产生重复技能。技能提供流程指导，仍需结合项目约定和实际测试判断。",
+      "contentCheckedAt": "2026-12-16T10:00:07+08:00",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "rank": 3,
+      "stars": 1689,
+      "language": "Shell",
+      "contentSources": [
+        {
+          "url": "https://github.com/mattpocock/skills/blob/main/README.md",
+          "sha": "ec29f5a0ef61c31fd2314f48378877b97708087a"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "title": "VoxCPM2 多语言语音合成模型",
+      "category": "媒体与娱乐",
+      "features": "根据文本生成多语言语音，支持声音设计与经授权的参考音色克隆。",
+      "overview": "VoxCPM 是开源文本转语音系统，最新的 VoxCPM2 可生成多语言语音，并提供自然语言描述声音、以短参考音频引导音色和流式输出等能力。项目提供模型权重、Python 接口、命令行及演示入口，适合制作可控的语音内容。",
+      "deployment": "可先使用官方在线演示；本地运行需 Python 3.10 至 3.12、PyTorch 与符合要求的 CUDA 环境，安装 voxcpm 后下载 VoxCPM2 权重，再按 README 的 Python 示例生成音频。",
+      "reason": "适合需要多语言旁白或原型配音的开发者与内容团队，例如为教学材料生成不同语言的试音，再人工审核发音与表达。",
+      "caution": "声音克隆须取得授权，不得用于冒充、欺诈或误导，生成内容宜明确标注。官方说明音色控制结果可能波动，仅列出 30 种支持语言；本地模型需要相应算力和安全评估。",
+      "repo": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "rank": 4,
+      "stars": 495,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/OpenBMB/VoxCPM/blob/main/README.md",
+          "sha": "0ec1bd3d63be30fc69cb00480ec349c8ce2d00c8"
+        }
+      ],
+      "isNew": true,
+      "contentCheckedAt": "2026-12-31T10:01:12+08:00"
+    },
+    {
+      "title": "Impeccable 智能体界面设计技能",
+      "category": "前端与设计",
+      "features": "为编码智能体提供界面设计改进、评审和规则检测技能。",
+      "overview": "Impeccable 是面向编码智能体的界面设计技能与检查工具。它提供针对排版、布局、色彩、动效等任务的指令，以及设计评审、可访问性和性能检查；规则检测器还可对常见的界面问题给出确定性提示，辅助迭代已有页面。",
+      "deployment": "可在项目目录按官方 README 用 npx impeccable install 安装技能，重载支持的编码工具后运行 impeccable init 建立项目背景，再针对单个页面或组件使用 critique、audit 等命令。",
+      "reason": "适合用 AI 维护网站或管理后台的前端团队，例如先审查一个定价区块的可用性，再逐项调整并复查结果。",
+      "caution": "安装与初始化会在项目中写入技能和背景文件，需先审查变更范围；评审与规则检测只是辅助判断，不能替代实际用户测试。浏览器实时模式会修改本地代码，使用前应确认项目权限。",
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "rank": 5,
+      "stars": 1065,
+      "language": "Rust",
+      "contentSources": [
+        {
+          "url": "https://github.com/pbakaus/impeccable/blob/main/README.md",
+          "sha": "ac4dedf50913431ee412e0ded8a2aeda0d05c11c"
+        }
+      ],
+      "isNew": false,
+      "contentCheckedAt": "2026-12-30T10:05:27+08:00"
+    },
+    {
+      "title": "Decepticon 授权红队智能体",
+      "category": "安全与隐私",
+      "features": "在批准的目标范围内组织安全演练流程、攻击链验证和证据整理。",
+      "overview": "Decepticon 是面向专业红队的自主智能体系统。操作员先定义获授权的目标与交战规则，再由系统协调侦察、验证和报告。当前开源发行版提供终端 CLI 与 Docker Compose 服务栈，也可供外部智能体通过 MCP 接入。",
+      "deployment": "可按官方最终版开源 Release 的说明安装 CLI 与 Docker Compose 服务栈，准备 Docker、Compose v2 和模型配置，再执行引导配置；外部智能体可按文档连接 MCP。",
+      "reason": "适合已有书面授权和明确交战规则的安全团队，在隔离测试环境中验证攻击链并整理演练证据。",
+      "caution": "只能对取得明确书面授权的目标使用，操作员须持续审核范围和行为。当前正式版含可选网页面板，但主分支已移除；桌面应用尚未发布，也无移动端。安装前应按所选版本核对功能与依赖。",
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 6,
+      "stars": 2052,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/BitterSecurity/Decepticon/blob/main/README.md",
+          "sha": "f27b397fe2921749d8e82a88370f37b9dbbe89e5"
+        }
+      ],
+      "isNew": false,
+      "contentCheckedAt": "2026-12-31T10:01:12+08:00"
+    },
+    {
+      "title": "RAGFlow 检索增强与智能体平台",
+      "category": "信息检索",
+      "features": "解析多源文档，构建带引用的知识检索和智能体问答流程。",
+      "overview": "RAGFlow 是开源检索增强生成平台，把复杂文档的解析、分块、检索和智能体工作流组合在一起。它支持多类数据源、可视化调整文本块、追溯回答引用，并能将文档或数据集整理为结构化知识成果，供问答系统使用。",
+      "deployment": "可先试用官方云服务；自托管可按 README 以 Docker Compose 启动指定发行版，再配置模型服务、嵌入模型及重排模型。源码启动主要用于开发调试。",
+      "reason": "适合需要从内部手册、报告等资料建立可回查问答系统的团队，例如导入大量文档后检查分块和引用，再接入业务助手。",
+      "caution": "README 建议自托管起步配置为 4 核 CPU、16 GB 内存、50 GB 磁盘，并要求较新 Docker 与 Compose；模型与解析任务可能增加资源消耗。回答仍需核对原文引用和权限设置。",
+      "repo": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "rank": 7,
+      "stars": 635,
+      "language": "Go",
+      "contentSources": [
+        {
+          "url": "https://github.com/infiniflow/ragflow/blob/main/README.md",
+          "sha": "5b629984668601b961b0a266be3fb9de9bed5661"
+        }
+      ],
+      "isNew": false,
+      "contentCheckedAt": "2026-12-31T10:01:12+08:00"
+    },
+    {
+      "title": "Agent WeChat 已暂停的微信客户端项目",
+      "category": "协作工具",
+      "features": "微信客户端项目已暂停开发并移除发布包，当前不提供新安装入口。",
+      "overview": "Agent WeChat 原定位为开源微信客户端与自动化工具。当前官方 README 已改为暂停公告：开发、发布版下载、Issue 与 Pull Request 均暂停。仓库仍在官方日榜，但现有说明不足以支持把它当作可正常安装维护的客户端推荐。",
+      "deployment": "当前官方 README 没有可下载的发布包或新的安装步骤；已持有旧版本的用户应先阅读暂停公告，并自行评估是否继续使用。",
+      "reason": "适合追踪开源微信客户端项目状态的开发者，或已持有旧版本、需要判断迁移与停用安排的用户。",
+      "caution": "维护者称 12 月 27 日有用户反馈账号受限，建议现有用户谨慎使用。项目已暂停且下载移除，不能保证功能、账号安全或后续维护。",
+      "repo": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "rank": 8,
+      "stars": 1024,
+      "language": "HTML",
+      "contentSources": [
+        {
+          "url": "https://github.com/thisnick/agent-wechat/blob/main/README.md",
+          "sha": "047722e47b1086c8a43e9afd20290da78307f7a0"
+        }
+      ],
+      "isNew": false,
+      "contentCheckedAt": "2026-12-31T10:01:12+08:00"
+    },
+    {
+      "title": "Marketing Skills 营销智能体技能集",
+      "category": "销售与营销",
+      "features": "为编码智能体提供文案、SEO、转化优化、分析与增长营销技能。",
+      "overview": "Marketing Skills 是面向技术营销人员和创始人的 Agent Skills 集合，将产品定位、文案、搜索优化、转化率、数据分析和增长任务拆成可选技能。它可由兼容 Agent Skills 的编码智能体读取，相关工具连接另有引导流程。",
+      "deployment": "可按官方 README 用 skills CLI 选择需要的技能并指定智能体，也可在支持的 Claude Code 或 Codex 环境安装插件。安装后先建立产品与受众背景，再调用具体营销技能。",
+      "reason": "适合小团队梳理落地页文案或搜索表现，例如先整理产品定位，再审查页面转化问题并产出待人工确认的修改建议。",
+      "caution": "技能输出只是建议，事实、投放和发布仍需人工审核；读取营销账号需另行配置受限凭据，第三方集成的费用和权限各异。安装路径应与所用智能体匹配。",
+      "repo": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "rank": 9,
+      "stars": 313,
+      "language": "JavaScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/coreyhaines31/marketingskills/blob/main/README.md",
+          "sha": "04ec8f2a7962ece3014d21b40d7193a2741c4cdf"
+        }
+      ],
+      "isNew": true,
+      "contentCheckedAt": "2026-12-31T10:01:12+08:00"
+    },
+    {
+      "title": "MinerU 文档解析工具",
+      "category": "信息检索",
+      "features": "把 PDF、图片及办公文档解析成 Markdown 与结构化数据，便于后续检索和处理。",
+      "overview": "MinerU 是文档解析项目，可从复杂 PDF、扫描图片和办公文件提取文本、表格等信息，并生成适合后续处理的 Markdown 与结构化结果。项目提供不同解析档位、命令行工具、Python SDK 和可选的网页界面。",
+      "deployment": "可在线体验，或在 Python 3.11 至 3.14 的虚拟环境安装 MinerU 4.x，使用 mineru-kit 解析文档。基础包支持本地 CPU，首次使用需下载模型；WebUI 与部分高吞吐后端需另装扩展。",
+      "reason": "适合要把论文、报告或扫描件整理进知识库的团队，例如先解析大量 PDF，再对正文和表格进行人工抽查与索引。",
+      "caution": "解析质量受扫描清晰度、版式和所选档位影响；模型下载和本地推理需要存储及算力。README 提示非 NVIDIA 设备的 Docker 部署说明仍待更新。",
+      "contentCheckedAt": "2026-12-31T10:01:12+08:00",
+      "repo": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "rank": 10,
+      "stars": 403,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/opendatalab/MinerU/blob/master/README.md",
+          "sha": "15e79ec24cc2e4cb768502a864bfd59c850b176b"
+        }
+      ],
+      "isNew": true
+    }
+  ]
+}
