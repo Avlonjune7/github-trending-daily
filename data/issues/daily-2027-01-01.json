@@ -1,0 +1,231 @@
+{
+  "id": "daily-2027-01-01",
+  "period": "daily",
+  "date": "2027-01-01",
+  "collectedAt": "2027-01-01T10:02:22+08:00",
+  "title": "GitHub 热榜日报 · 官方前十",
+  "sourceUrl": "https://github.com/trending?since=daily",
+  "note": "北京时间 2027-01-01 读取 GitHub 官方 Trending 日榜，页面显示 11 个条目，仅按原始顺序收录前 10 名；stars 为页面当时显示的 stars today，并非北京时间自然日结算。跨日期重复上榜正常保留。未取得符合本期日期与数值约束的同期历史快照，省略 metrics，增长率保持缺失，不以当前总 Star 估算。项目介绍依据官方仓库 README 核验；未逐项安装实测。",
+  "projects": [
+    {
+      "title": "Agent Sprite Forge 游戏美术技能集",
+      "category": "游戏工具",
+      "features": "借助编码智能体制作角色动作、场景素材和可在浏览器试玩的 2D 游戏。",
+      "overview": "Agent Sprite Forge 是面向 Claude Code、Codex 等编码智能体的游戏美术技能集。它可从创作要求生成角色、动作、地图和场景素材，并用仓库工具整理动画与导出结果；当前 README 也展示从素材延伸到可在浏览器运行的游戏原型。",
+      "deployment": "可按官方 README 在 Python 环境安装依赖，并把技能接入所用智能体后开启新会话。部分视频流程需要 ffmpeg 5.1 以上，某些场景制作需要 Blender；图像生成使用已登录的支持客户端或另配 API。",
+      "reason": "适合制作原创 2D 游戏原型的独立开发者，例如先确定角色画风，再扩展动作和场景，最后检查浏览器原型的实际表现。",
+      "caution": "生成的造型、动作和导出结果仍需人工审查，复杂动作可能需要重做。模型服务条款决定生成资产的使用权；不同路线的工具和硬件要求并不相同。",
+      "contentCheckedAt": "2027-01-01T10:03:47+08:00",
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rank": 1,
+      "stars": 1260,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md",
+          "sha": "4479ae177119a0d1d85c9486fbd21fb880f5b7e6"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "title": "工程实践 Agent Skills",
+      "category": "开发工具",
+      "features": "提供可组合的编码智能体技能，覆盖需求澄清、测试、调试与项目协作。",
+      "overview": "这是一组面向实际软件工程的轻量 Agent Skills。项目把需求澄清、共享术语、测试驱动开发、问题诊断等工作拆成可组合技能，让开发者按需选用并调整，而不是强制采用单一完整流程。",
+      "deployment": "可在 Claude Code、Codex、Copilot 等支持的宿主按 README 安装插件，也可用 skills CLI 复制可编辑文件。安装后在每个仓库运行一次 setup 技能，配置问题跟踪与文档位置。",
+      "reason": "适合希望给编码智能体加入明确反馈循环的开发团队，例如在改功能前先澄清需求，再用测试和调试技能验证结果。",
+      "caution": "插件安装与复制文件的更新方式不同；同一智能体同时安装两种路径会产生重复技能。技能提供流程指导，仍需结合项目约定和实际测试判断。",
+      "contentCheckedAt": "2026-12-16T10:00:07+08:00",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "rank": 2,
+      "stars": 1489,
+      "language": "Shell",
+      "contentSources": [
+        {
+          "url": "https://github.com/mattpocock/skills/blob/main/README.md",
+          "sha": "ec29f5a0ef61c31fd2314f48378877b97708087a"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "title": "Shannon Web 应用自主渗透测试代理",
+      "category": "安全与隐私",
+      "features": "结合源码分析与实际攻击验证，为 Web 应用和 API 生成漏洞证据。",
+      "overview": "Shannon 是可在本地运行的开源 AI 渗透测试代理。它分析目标应用源码，定位潜在攻击路径，再通过浏览器和命令行工具对运行中的 Web 应用及 API 执行验证；最终报告收录能复现的漏洞证据，也可接入开发和 CI 流程。",
+      "deployment": "按官方 README 准备 Docker、Node.js 22 以上和模型服务凭据，使用交互式安装流程配置后，指向自有或已授权应用的测试地址及源码目录启动扫描。",
+      "reason": "适合拥有源码的开发或安全团队在隔离测试环境中检查上线前风险，例如对内部 Web 应用验证权限或输入处理缺陷，再由人工复核报告。",
+      "caution": "工具会主动执行攻击动作，可能修改目标状态；只可用于自有或明确书面授权的非生产环境。扫描需要模型费用与时间，模型提供方的安全限制可能中断任务，报告仍需人工复核。",
+      "contentCheckedAt": "2027-01-01T10:03:47+08:00",
+      "repo": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "rank": 3,
+      "stars": 207,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/KeygraphHQ/shannon/blob/main/README.md",
+          "sha": "b3a5d0032c00f885560194bc687b64ab0f247908"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "title": "MinerU 文档解析工具",
+      "category": "信息检索",
+      "features": "把 PDF、图片及办公文档解析成 Markdown 与结构化数据，便于后续检索和处理。",
+      "overview": "MinerU 是文档解析项目，可从复杂 PDF、扫描图片和办公文件提取文本、表格等信息，并生成适合后续处理的 Markdown 与结构化结果。项目提供不同解析档位、命令行工具、Python SDK 和可选的网页界面。",
+      "deployment": "可在线体验，或在 Python 3.11 至 3.14 的虚拟环境安装 MinerU 4.x，使用 mineru-kit 解析文档。基础包支持本地 CPU，首次使用需下载模型；WebUI 与部分高吞吐后端需另装扩展。",
+      "reason": "适合要把论文、报告或扫描件整理进知识库的团队，例如先解析大量 PDF，再对正文和表格进行人工抽查与索引。",
+      "caution": "解析质量受扫描清晰度、版式和所选档位影响；模型下载和本地推理需要存储及算力。README 提示非 NVIDIA 设备的 Docker 部署说明仍待更新。",
+      "contentCheckedAt": "2026-12-31T10:01:12+08:00",
+      "repo": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "rank": 4,
+      "stars": 968,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/opendatalab/MinerU/blob/master/README.md",
+          "sha": "15e79ec24cc2e4cb768502a864bfd59c850b176b"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "title": "Maigret 公开用户名检索工具",
+      "category": "安全与隐私",
+      "features": "按用户名检索多个公开网站上的账号，并汇总可见资料。",
+      "overview": "Maigret 是开源信息收集工具，输入用户名后检查多个网站是否存在对应公开账号，汇总页面可见信息并生成报告。它不需要平台 API 密钥，可用于对自己公开网络足迹的排查，但同名匹配并不等于同一人。",
+      "deployment": "在 Python 3.10 以上环境安装 maigret 包，再用命令行输入要核查的用户名；项目也提供可选的网页界面及报告输出方式。",
+      "reason": "适合安全研究者或个人检查公开账号暴露情况，例如核查自己长期使用的网名在不同网站留下的可见资料。",
+      "caution": "搜索结果可能有同名账号、错误匹配或过期页面，不能据此断定身份。使用时应尊重隐私和网站规则，不将公开资料汇总用于骚扰或未经授权的追踪。",
+      "repo": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "rank": 5,
+      "stars": 152,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/soxoj/maigret/blob/main/README.md",
+          "sha": "580f021763b98f87c36029aa4a1b4b695269da41"
+        }
+      ],
+      "isNew": true,
+      "contentCheckedAt": "2027-01-01T10:03:47+08:00"
+    },
+    {
+      "title": "Firecrawl 网页数据采集工具",
+      "category": "信息检索",
+      "features": "将网页抓取、站点爬取和链接发现结果转成适合应用与智能体处理的内容。",
+      "overview": "Firecrawl 提供网页搜索、抓取和站点内容获取能力，可把页面整理为供智能体使用的 Markdown。仓库包含本地二进制、可自托管服务端及 SDK；云端还提供规模化搜索和 Alexandria 数据提供方接口。",
+      "deployment": "可用官方 CLI 快速抓取公开页面，或安装 Firecrawl Local 在本机运行抓取与 MCP 服务；需要规模化搜索可用云服务，完整自托管需部署 API 及依赖组件。",
+      "reason": "适合需要把公开网站内容导入知识库或智能体工作流的开发者，例如批量抓取文档站并转成可检索文本。",
+      "caution": "本地版的搜索及部分高级能力会使用云端；页面抓取失败时默认可回退云端，需按文档关闭云端调用以满足数据边界。动态页面还依赖本机浏览器。",
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "rank": 6,
+      "stars": 1189,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
+          "sha": "1e5385867f0664cc39b3581f706380a445ae56b6"
+        }
+      ],
+      "contentCheckedAt": "2027-01-01T10:03:47+08:00",
+      "isNew": true
+    },
+    {
+      "title": "Render Anything 本地创意渲染工具",
+      "category": "媒体与娱乐",
+      "features": "让智能体在本机制作视频、广告动效与游戏，并在浏览器查看版本。",
+      "overview": "Render Anything 是本地创意制作工具，底层引擎及命令仍称 raea。用户描述目标，由智能体编写和编辑作品；工具可制作视频、广告、动效与游戏，并通过浏览器查看多个版本、标注画面及反馈修改。",
+      "deployment": "可按官方 README 在 Apple Silicon Mac、Linux x86_64 或 Windows 10/11 安装；安装后由配套技能引导智能体使用 raea 命令，raea serve 可在浏览器打开作品。",
+      "reason": "适合需要反复调整短视频或广告版本的创作者，例如基于同一素材制作不同开头、尺寸和时长，并集中查看与反馈。",
+      "caution": "渲染速度取决于本机硬件与素材；README 的速度对比是特定机器和任务结果，不代表通用性能。Linux 还需系统 FFmpeg 和音频依赖；生成内容应人工审核。",
+      "repo": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "rank": 7,
+      "stars": 318,
+      "language": "TypeScript",
+      "contentSources": [
+        {
+          "url": "https://github.com/shinyobjectz/raea/blob/main/README.md",
+          "sha": "1ebbca6e78460570592a74489fa55912f2dd5cf9"
+        }
+      ],
+      "isNew": true,
+      "contentCheckedAt": "2027-01-01T10:03:47+08:00"
+    },
+    {
+      "title": "Hatchet 持久化后台任务编排平台",
+      "category": "开发工具",
+      "features": "为后台任务和智能体工作流提供队列、重试、监控及持久化执行。",
+      "overview": "Hatchet 是后台任务与工作流编排平台，支持 Python、TypeScript、Go 和 Ruby 应用。它管理任务排队、重试、定时与事件触发，并提供监控和日志；以 PostgreSQL 保存运行状态，使长任务在故障后可恢复。",
+      "deployment": "可先使用官方云服务；本地试用可安装 CLI，在具备 Docker 的 macOS、Linux 或 WSL 环境启动服务。自托管生产环境需按官方文档准备数据库和运行配置。",
+      "reason": "适合需要可靠执行长时间任务的应用团队，例如将批量处理或智能体工作流移出请求线程，并观察失败与重试情况。",
+      "caution": "自托管增加数据库、队列与运维成本，任务重试还需要应用自身处理幂等性。云服务及自托管能力应按实际部署需求评估。",
+      "repo": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "rank": 8,
+      "stars": 35,
+      "language": "Go",
+      "contentSources": [
+        {
+          "url": "https://github.com/hatchet-dev/hatchet/blob/main/README.md",
+          "sha": "85e29a55b6a567d7bfc818f945f00b4359b3e54f"
+        }
+      ],
+      "isNew": true,
+      "contentCheckedAt": "2027-01-01T10:03:47+08:00"
+    },
+    {
+      "title": "DeerFlow 2.0 智能体运行框架",
+      "category": "AI 与智能体",
+      "features": "通过子智能体、记忆、沙箱和可扩展技能组织复杂任务。",
+      "overview": "DeerFlow 2.0 是开源智能体运行框架，结合子智能体编排、记忆、隔离沙箱和技能系统来执行研究与内容工作流。它由早期深度研究工具重写而来，现行 2.0 与 1.x 不共享代码，旧版仍在独立分支。",
+      "deployment": "可克隆仓库并按 README 的交互式配置准备模型凭据，再用 Docker 启动沙箱和服务；本地开发还需 Python 3.12、Node.js 22 及相关工具。",
+      "reason": "适合需要自己控制多步骤智能体流程的开发团队，例如把资料研究、内容整理与结果复核拆成可扩展的技能和子任务。",
+      "caution": "部署涉及模型服务、沙箱和多个组件，运行成本及权限边界需要自行评估。2.0 为重写版本，沿用 1.x 的集成或教程前须核对兼容性；对外暴露服务应先阅读安全说明。",
+      "repo": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "rank": 9,
+      "stars": 376,
+      "language": "Python",
+      "contentSources": [
+        {
+          "url": "https://github.com/bytedance/deer-flow/blob/main/README.md",
+          "sha": "c67f861b90018cc03d2d313897b83acd0e3e6892"
+        }
+      ],
+      "isNew": true,
+      "contentCheckedAt": "2027-01-01T10:03:47+08:00"
+    },
+    {
+      "title": "NVIDIA UEFI 显卡实验解锁工具",
+      "category": "设备工具",
+      "features": "在系统启动前尝试调整部分 NVIDIA 显卡的易失性性能限制。",
+      "overview": "nv-uefi-unlocker 是面向特定 GeForce 显卡的 UEFI 预驱动实验工具。它从 U 盘启动，在驱动加载前尝试调整部分计算能力限制，再链式启动操作系统；项目声称无需刷写 VBIOS，断电后状态会复原。",
+      "deployment": "先按官方兼容性矩阵核对具体 GPU、驱动和固件要求，再阅读 FAQ 与 Release 说明制作启动 U 盘，在可恢复的测试设备上操作并比较解锁前后状态。",
+      "reason": "适合了解硬件风险、拥有兼容显卡且可接受实验失败的研究者，在非关键设备上验证特定计算负载的差异。",
+      "caution": "兼容性和收益因显卡批次、驱动及负载而异，README 的个别案例不能外推所有型号。UEFI 与安全启动设置可能影响正常引导；出现异常应停止并按官方恢复说明处理。",
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "rank": 10,
+      "stars": 1774,
+      "language": "Rust",
+      "contentSources": [
+        {
+          "url": "https://github.com/physicsdolphin/nv-uefi-unlocker/blob/main/README.md",
+          "sha": "fd2257336cc7a183640c1cd1140a381f7f433138"
+        }
+      ],
+      "isNew": true,
+      "contentCheckedAt": "2027-01-01T10:03:47+08:00"
+    }
+  ]
+}
